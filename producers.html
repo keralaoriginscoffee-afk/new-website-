@@ -604,10 +604,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kozhikode-2026">Kozhikode · Edition 01</a></div></div>
 </article>
 </div>
-<div class="pd-event-note">
-<div><p class="kicker">Kochi · Completed</p><p>10 October 2026 · 2–6 PM · Cochin Club, Fort Kochi</p></div>
-<a class="btn-max" data-ko-registration="" href="/kochi-2026#gallery">View Kochi photos</a>
-</div>
+
 </div>
 </section>
 <section class="buy" id="source">
@@ -883,14 +880,21 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   var buttons=Array.from(controls.querySelectorAll('[data-edition-filter]'));
   var count=document.getElementById('producer-count');
   var labels={all:'across both editions',kochi:'for Kochi · Edition 02',kozhikode:'from Kozhikode · Edition 01'};
+  var districts={"krishnagiri-estate": "wayanad", "kuruvinakunnel-estate": "idukki", "on-ground": "wayanad", "pampadumpara-estate": "idukki", "poabs-seethargundu": "palakkad", "puliyarmala-estate": "", "rose-garden": "wayanad", "silent-valley-coffee": "palakkad", "terra-vagamon-conservancy": "idukki", "windermere-estate": "idukki", "woodlands-estate": "wayanad", "koffykraft": "kollam", "vernacular": "wayanad"};
+  var chosenDistrict=new URLSearchParams(location.search).get('district');
+  if(!Object.values(districts).includes(chosenDistrict)) chosenDistrict=null;
   function filter(value){
+    if(value!=='district' && chosenDistrict){
+      chosenDistrict=null;
+      var url=new URL(location.href);url.searchParams.delete('district');history.replaceState(history.state,'',url);
+    }
     var visible=0;
     cards.forEach(function(card){
-      card.hidden=value!=='all'&&!card.dataset.producerEditions.split(' ').includes(value);
+      card.hidden=value==='district' ? districts[card.id]!==chosenDistrict : value!=='all'&&!card.dataset.producerEditions.split(' ').includes(value);
       if(!card.hidden)visible++;
     });
     buttons.forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.editionFilter===value));});
-    count.textContent=visible+' collaborators '+labels[value];
+    count.textContent=value==='district' ? visible+(visible===1?' entry in ':' entries in ')+chosenDistrict[0].toUpperCase()+chosenDistrict.slice(1) : visible+' collaborators '+labels[value];
   }
   function revealLinkedProducer(){
     var id;
@@ -903,6 +907,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   }
   buttons.forEach(function(button){button.addEventListener('click',function(){filter(button.dataset.editionFilter);});});
   controls.hidden=false;
+  if(chosenDistrict)filter('district');
   addEventListener('hashchange',revealLinkedProducer);
   revealLinkedProducer();
 })();
