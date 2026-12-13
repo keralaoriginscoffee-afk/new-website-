@@ -1,32 +1,279 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en-IN">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Kerala Coffee Gatherings | Kochi &amp; Kozhikode | Kerala Origins</title>
-<meta name="description" content="Join a Kerala coffee tasting or offer to host one. Revisit the 2026 gatherings in Kochi and Kozhikode through photos, coffees and the farms behind them." />
-<link rel="canonical" href="https://www.keralaoriginscoffee.com/events" />
-<meta name="robots" content="index,follow,max-image-preview:large" />
-<meta name="theme-color" content="#0B4F3A" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Kerala Origins" />
-<meta property="og:title" content="Kerala Coffee Gatherings | Kochi &amp; Kozhikode | Kerala Origins" />
-<meta property="og:description" content="Join a Kerala coffee tasting or offer to host one. Revisit the 2026 gatherings in Kochi and Kozhikode through photos, coffees and the farms behind them." />
-<meta property="og:url" content="https://www.keralaoriginscoffee.com/events" />
-<meta property="og:locale" content="en_IN" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Kerala Coffee Gatherings | Kochi &amp; Kozhikode | Kerala Origins" />
-<meta name="twitter:description" content="Join a Kerala coffee tasting or offer to host one. Revisit the 2026 gatherings in Kochi and Kozhikode through photos, coffees and the farms behind them." />
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-<link rel="manifest" href="/site.webmanifest" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;500&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Manrope:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/styles.css?v=20261212b" />
-<link rel="stylesheet" href="/events.css?v=20261212b" />
-<link rel="stylesheet" href="/events-archive.css?v=20261212b" />
-<link rel="stylesheet" href="/gatherings.css?v=20261212b" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+
+
+<meta content="index,follow,max-image-preview:large" name="robots"/>
+<meta content="#0B4F3A" name="theme-color"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link href="/favicon.ico" rel="icon" sizes="any"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;500&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Manrope:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&amp;display=swap" rel="stylesheet"/>
+<style>/* KERALA ORIGINS — Kaapi Kada Almanac shared system */
+html,body{overflow-x:clip;max-width:100%}
+:root{
+  --green:#0B4F3A; --green-deep:#083A2A;
+  --paper:#F4E8CF; --paper-warm:#EEDFC0;
+  --ink:#191510;
+  --turmeric:#F2B827; --cherry:#D6472F;
+  --monsoon:#2D6275; --earth:#70432F;
+  --head:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Manrope",system-ui,sans-serif;
+  --serif:"Source Serif 4",Georgia,serif;
+  --mal:"Anek Malayalam",sans-serif;
+}
+
+/* ---------- marquee ticker ---------- */
+.ticker{overflow:hidden;white-space:nowrap;padding:13px 0;position:relative}
+.ticker-track{display:inline-block;animation:tk 26s linear infinite;will-change:transform}
+.ticker span{
+  font-family:var(--head);font-weight:700;font-size:1.05rem;letter-spacing:.02em;
+  text-transform:uppercase;padding:0 26px;display:inline-block;
+}
+.ticker .m{font-family:var(--mal);font-weight:500;text-transform:none}
+.ticker.t-turmeric{background:var(--turmeric);color:var(--ink)}
+.ticker.t-cherry{background:var(--cherry);color:var(--paper)}
+.ticker.t-green{background:var(--green);color:var(--turmeric)}
+.ticker.t-monsoon{background:var(--monsoon);color:var(--paper)}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none}}
+
+/* ---------- matchbox stamp ---------- */
+.stamp-box{
+  display:inline-flex;flex-direction:column;gap:2px;
+  border:2.5px solid var(--ink);padding:10px 14px 9px;
+  background:var(--paper);color:var(--ink);
+  box-shadow:4px 4px 0 var(--ink);
+  font-family:var(--body);font-weight:700;font-size:10px;
+  letter-spacing:.18em;text-transform:uppercase;line-height:1.35;
+  transform:rotate(var(--rot,-2deg));
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.stamp-box b{font-family:var(--head);font-size:1.15rem;letter-spacing:-.01em;font-weight:700}
+.stamp-box .m{font-family:var(--mal);font-weight:500;font-size:.8rem;text-transform:none;letter-spacing:0}
+.stamp-box:hover{transform:rotate(0) translateY(-3px);box-shadow:6px 8px 0 var(--ink)}
+.stamp-box.s-cherry{background:var(--cherry);color:var(--paper);border-color:var(--ink)}
+.stamp-box.s-turmeric{background:var(--turmeric);color:var(--ink)}
+.stamp-box.s-green{background:var(--green);color:var(--paper)}
+.stamp-box.s-monsoon{background:var(--monsoon);color:var(--paper)}
+.stamp-row{display:flex;flex-wrap:wrap;gap:18px 22px;align-items:flex-start}
+
+/* ---------- nav + menu overlay ---------- */
+.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:2.5px solid var(--ink)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.nav img{height:36px;width:auto;display:block}
+.menu-btn{
+  font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--ink);color:var(--paper);border:none;cursor:pointer;padding:12px 22px;
+  box-shadow:3px 3px 0 var(--turmeric);transition:transform .2s ease,box-shadow .2s ease;
+}
+.menu-btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--turmeric)}
+@media(max-width:820px){.nav img{height:30px}.nav .wrap{height:60px}}
+
+.menu{
+  position:fixed;inset:0;z-index:100;background:var(--green);color:var(--paper);
+  display:flex;flex-direction:column;padding:26px 28px 40px;
+  transform:translateY(-102%);transition:transform .5s cubic-bezier(.2,.7,.2,1);
+  overflow:hidden;
+}
+.menu-top,.menu-links{position:relative;z-index:2}
+.menu.open{transform:none}
+.menu-top{display:flex;justify-content:space-between;align-items:center}
+.menu-top img{height:34px}
+.menu-x{
+  font-family:var(--head);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--turmeric);color:var(--ink);border:none;cursor:pointer;padding:12px 22px;
+  box-shadow:3px 3px 0 var(--ink);
+}
+.menu-links{margin:auto 0;display:flex;flex-direction:column;gap:4px}
+.menu-links a{
+  font-family:var(--head);font-weight:700;letter-spacing:-.03em;line-height:1.06;
+  font-size:clamp(2rem,7vw,4.2rem);color:var(--paper);text-decoration:none;
+  display:flex;align-items:baseline;gap:18px;padding:8px 0;
+  transition:color .2s ease,transform .25s ease;
+}
+.menu-links a:hover{color:var(--turmeric);transform:translateX(14px)}
+.menu-links .no{font-family:var(--body);font-weight:700;font-size:12px;letter-spacing:.2em;color:var(--turmeric)}
+.menu-links .m{font-family:var(--mal);font-weight:400;font-size:.42em;color:rgba(244,232,207,.65)}
+.menu-foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  font-family:var(--body);font-weight:600;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:rgba(244,232,207,.7)}
+
+/* ---------- subpage scaffolding ---------- */
+.page-hero{position:relative;overflow:hidden;border-bottom:2.5px solid var(--ink)}
+.page-hero .wrap{position:relative;z-index:2;padding:72px 28px 64px}
+.kicker{font-family:var(--body);font-weight:700;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.page-hero h1{
+  font-family:var(--head);font-weight:700;letter-spacing:-.035em;line-height:.96;
+  font-size:clamp(2.6rem,8vw,5.6rem);margin-top:16px;
+}
+.page-hero .malline{font-family:var(--mal);font-size:clamp(1.05rem,2.4vw,1.5rem);margin-top:14px}
+
+.fx{opacity:0;transform:translateY(38px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
+
+.grain::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.3;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+
+.btn-max{
+  display:inline-block;font-family:var(--head);font-weight:700;font-size:14px;
+  letter-spacing:.1em;text-transform:uppercase;text-decoration:none;
+  padding:16px 30px;border:2.5px solid var(--ink);color:var(--ink);background:var(--turmeric);
+  box-shadow:5px 5px 0 var(--ink);transition:transform .2s ease,box-shadow .2s ease;
+}
+.btn-max:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.btn-max.b-cherry{background:var(--cherry);color:var(--paper)}
+.btn-max.b-paper{background:var(--paper)}
+
+/* off-register signboard headline — shadow-based, cannot desync from the text */
+.offreg{text-shadow:4px 4px 0 rgba(214,71,47,.55)}
+
+/* ---------- home page maximalist overrides ---------- */
+body.home .nav{border-bottom:2.5px solid var(--ink)}
+body.home .prologue{background:var(--green)}
+body.home .prologue blockquote{color:var(--paper)}
+body.home .prologue blockquote em{color:var(--turmeric)}
+body.home .prologue .who{color:rgba(244,232,207,.75)}
+body.home .editorial{background:var(--paper)}
+body.home .register{background:var(--cherry)!important;border-top:2.5px solid var(--ink)}
+body.home .register .eyebrow{color:var(--turmeric)!important}
+body.home .register .btn{border:2.5px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+body.home .btn{border-width:2.5px}
+body.home .hero-stamps{
+  position:absolute;left:28px;bottom:30px;z-index:6;display:flex;gap:16px;flex-wrap:wrap;max-width:46%;
+}
+@media(max-width:820px){body.home .hero-stamps{position:static;margin:18px 24px 0;max-width:100%}}
+
+/* footer shared */
+footer{background:var(--ink);color:var(--paper);padding:56px 0 36px;border-top:2.5px solid var(--turmeric);position:relative;overflow:hidden}
+/* flex column on the wrap means margins between fgrid/pluck/fbot are exact,
+   never collapse with each other — the old gap was margin-collapse between
+   a negative margin and .fbot's own margin-top fighting each other */
+footer .wrap{display:flex;flex-direction:column}
+.footer-pluck{
+  position:absolute;right:0;bottom:74px;z-index:1;pointer-events:none;display:block;line-height:0;
+  height:calc(100% - 132px);max-height:280px;
+}
+.footer-pluck img{height:100%;width:auto;display:block;margin-left:auto;filter:brightness(.82) saturate(.95);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 12%);
+          mask-image:linear-gradient(180deg,transparent 0,#000 12%);}
+footer img{height:40px;margin-bottom:24px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;position:relative;z-index:2;padding-right:min(420px,34%)}
+.fgrid h4{font-family:var(--body);font-weight:700;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;opacity:.55;margin-bottom:12px}
+.fgrid a{display:block;color:var(--paper);text-decoration:none;opacity:.85;font-size:.95rem;margin-bottom:8px;font-family:var(--body)}
+.fgrid a:hover{color:var(--turmeric)}
+.fgrid p{opacity:.8;font-size:.95rem;font-family:var(--body)}
+.fbot{margin-top:40px;padding-top:20px;border-top:1px solid rgba(244,232,207,.18);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
+  font-family:var(--body);font-weight:600;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.6}
+@media(max-width:820px){
+  .fgrid{grid-template-columns:1fr;padding-right:0}
+  /* smaller, right-aligned corner accent rather than a dominant image;
+     flex-column parent means this margin is exact, not a collapse guess */
+  .footer-pluck{position:static;width:min(50vw,200px);height:auto;max-height:none;margin:18px -28px 0 auto}
+  .footer-pluck img{width:100%;height:auto}
+  .footer-pluck+.fbot{margin-top:0}
+}
+
+
+/* ---------- edition photo slider ---------- */
+/* buttons sit INSIDE the slider box (positive offset, overlaid on the
+   edge photo) rather than hanging past it — a negative-offset button
+   floating outside its own container is exactly the kind of thing an
+   ancestor overflow rule can clip; this way it can't, on any browser. */
+.slider{position:relative;margin:20px 0 44px;padding:0 4px}
+.shots{
+  display:flex;gap:14px;overflow-x:auto;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;padding-bottom:4px;
+}
+.shots::-webkit-scrollbar{display:none}
+.slide{flex:0 0 calc((100% - 28px)/3);scroll-snap-align:start;margin:0}
+.slide picture{
+  display:block;position:relative;width:100%;aspect-ratio:5/4;
+  background:var(--paper-warm);border:2.5px solid var(--ink);overflow:hidden;
+}
+.slide img{
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:cover;display:block;
+  opacity:0;transition:opacity .45s ease;
+}
+.slide img.ready{opacity:1}
+.sl-btn{
+  position:absolute;top:calc(50% - 34px - 4px);transform:translateY(-50%);
+  width:44px;height:44px;border-radius:50%;
+  background:var(--turmeric);color:var(--ink);border:2.5px solid var(--ink);
+  box-shadow:3px 3px 0 var(--ink);cursor:pointer;font-size:18px;line-height:1;
+  display:flex;align-items:center;justify-content:center;z-index:3;
+  -webkit-tap-highlight-color:transparent;transition:transform .15s ease;
+}
+.sl-btn:hover{transform:translateY(-50%) scale(1.07)}
+.sl-prev{left:6px}
+.sl-next{right:6px}
+@media(max-width:820px){
+  .slider{padding:0 2px}
+  .shots{gap:8px}
+  .slide{flex:0 0 calc((100% - 16px)/3)}
+  .sl-btn{width:38px;height:38px;font-size:16px}
+  .sl-prev{left:2px}.sl-next{right:2px}
+}
+
+
+/* ---------- menu scene: illustrated ghats, mist, hornbills ---------- */
+.menu-scene{position:absolute;inset:0;z-index:0;pointer-events:none}
+.menu-scene img{display:block}
+
+/* flyby: outer element crosses, inner bobs, two aligned frames flap */
+.m-fly{
+  position:absolute;top:22%;left:0;
+  width:min(150px,24vw);aspect-ratio:565/414;
+  animation:m-cross 19s linear infinite;
+}
+.m-bob{position:absolute;inset:0;animation:m-bob 2.6s ease-in-out infinite alternate}
+.m-bob img{position:absolute;inset:0;width:100%;height:100%}
+.hb-down img{animation:m-flap-a .52s steps(1) infinite}
+.hb-up img{animation:m-flap-b .52s steps(1) infinite}
+@keyframes m-flap-a{0%{opacity:1}50%{opacity:0}100%{opacity:1}}
+@keyframes m-flap-b{0%{opacity:0}50%{opacity:1}100%{opacity:0}}
+@keyframes m-bob{from{transform:translateY(-7px)}to{transform:translateY(7px)}}
+@keyframes m-cross{
+  0%{transform:translateX(-30vw)}
+  72%{transform:translateX(105vw)}
+  72.01%,100%{transform:translateX(-30vw)}
+}
+
+@media(max-width:820px){
+  .m-fly{top:15%}
+}
+@media (prefers-reduced-motion:reduce){
+  .m-fly{display:none}
+}
+</style>
+<link href="/events.css" rel="stylesheet"/>
 <style>
 footer{position:relative;isolation:isolate}
 /* misty Ghats backdrop: wide art on desktop, tall art on mobile. The footer keeps
@@ -66,210 +313,240 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   }
 }
 </style>
-<script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "CollectionPage",
-      "@id": "https://www.keralaoriginscoffee.com/events#page",
-      "url": "https://www.keralaoriginscoffee.com/events",
-      "name": "Kerala Coffee Gatherings | Kochi & Kozhikode | Kerala Origins",
-      "description": "Join a Kerala coffee tasting or offer to host one. Revisit the 2026 gatherings in Kochi and Kozhikode through photos, coffees and the farms behind them.",
-      "inLanguage": "en-IN",
-      "isPartOf": {
-        "@id": "https://www.keralaoriginscoffee.com/#site"
-      },
-      "about": {
-        "@id": "https://www.keralaoriginscoffee.com/#org"
-      },
-      "mainEntity": {
-        "@id": "https://www.keralaoriginscoffee.com/events#events"
-      }
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://www.keralaoriginscoffee.com/events#events",
-      "name": "Kerala Origins gatherings",
-      "numberOfItems": 2,
-      "itemListOrder": "https://schema.org/ItemListOrderAscending",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Kerala Origins Kozhikode 2026",
-          "url": "https://www.keralaoriginscoffee.com/kozhikode-2026"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Kerala Origins Kochi 2026",
-          "url": "https://www.keralaoriginscoffee.com/kochi-2026"
-        }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.keralaoriginscoffee.com/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Gatherings",
-          "item": "https://www.keralaoriginscoffee.com/events"
-        }
-      ]
-    }
-  ]
-}</script>
-<link rel="stylesheet" href="/community.css?v=20261213" />
-<meta property="og:image" content="https://www.keralaoriginscoffee.com/assets/share/events.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:alt" content="Kerala Origins · Kerala coffee, shared." />
-<meta name="twitter:image" content="https://www.keralaoriginscoffee.com/assets/share/events.jpg" />
-<meta name="twitter:image:alt" content="Kerala Origins · Kerala coffee, shared." />
-</head>
-<body class="ko-events ko-event-archive">
-<a class="ko-skip" href="#events-main">Skip to main content</a>
+
+<title>Kerala Origins Coffee Events | Kochi &amp; Kozhikode</title><link href="https://www.keralaoriginscoffee.com/events" rel="canonical"/><meta content="Explore Kerala Origins coffee showcases in Kochi and Kozhikode, with event photographs, producer programmes and completed event archives." name="description"/><meta content="website" property="og:type"/><meta content="Kerala Origins" property="og:site_name"/><meta content="Kerala Origins Coffee Events | Kochi &amp; Kozhikode" property="og:title"/><meta content="Explore Kerala Origins coffee showcases in Kochi and Kozhikode, with event photographs, producer programmes and completed event archives." property="og:description"/><meta content="https://www.keralaoriginscoffee.com/events" property="og:url"/><meta content="https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-01.webp" property="og:image"/><meta content="image/webp" property="og:image:type"/><meta content="1536" property="og:image:width"/><meta content="1026" property="og:image:height"/><meta content="Guests gathered around a table of coffee samples and cupping bowls at Kerala Origins Kochi." property="og:image:alt"/><meta content="en_IN" property="og:locale"/><meta content="summary_large_image" name="twitter:card"/><meta content="Kerala Origins Coffee Events | Kochi &amp; Kozhikode" name="twitter:title"/><meta content="Explore Kerala Origins coffee showcases in Kochi and Kozhikode, with event photographs, producer programmes and completed event archives." name="twitter:description"/><meta content="https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-01.webp" name="twitter:image"/><meta content="Guests gathered around a table of coffee samples and cupping bowls at Kerala Origins Kochi." name="twitter:image:alt"/><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://www.keralaoriginscoffee.com/events#page", "url": "https://www.keralaoriginscoffee.com/events", "name": "Kerala Origins Coffee Events | Kochi & Kozhikode", "description": "Explore Kerala Origins coffee showcases in Kochi and Kozhikode, with event photographs, producer programmes and completed event archives.", "inLanguage": "en-IN", "isPartOf": {"@id": "https://www.keralaoriginscoffee.com/#site"}, "about": {"@id": "https://www.keralaoriginscoffee.com/#org"}, "mainEntity": {"@id": "https://www.keralaoriginscoffee.com/events#events"}}, {"@type": "ItemList", "@id": "https://www.keralaoriginscoffee.com/events#events", "name": "Kerala Origins event archive", "numberOfItems": 2, "itemListOrder": "https://schema.org/ItemListOrderDescending", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kerala Origins Kochi 2026", "url": "https://www.keralaoriginscoffee.com/kochi-2026"}, {"@type": "ListItem", "position": 2, "name": "Kerala Origins Kozhikode 2026", "url": "https://www.keralaoriginscoffee.com/kozhikode-2026"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.keralaoriginscoffee.com/"}, {"@type": "ListItem", "position": 2, "name": "Events", "item": "https://www.keralaoriginscoffee.com/events"}]}]}</script></head>
+<body class="ko-events">
+<a class="ko-skip" href="#events-main">Skip to events</a>
 <nav class="nav">
-  <div class="wrap">
-    <a href="/"><img height="38" width="144" src="/logo-green.png" srcset="/logo-green.png 1x, /logo-green@2x.png 2x, /logo-green@3x.png 3x" alt="Kerala Origins" /></a>
-
-    <button type="button" class="menu-btn" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">Menu</button>
-  </div>
-</nav>
-
-<div class="menu" id="site-menu" inert aria-hidden="true" role="dialog" aria-modal="true" aria-label="Menu">
-  <div class="menu-scene" aria-hidden="true">
-    <div class="m-fly"><div class="m-bob">
-      <picture class="hb-down"><source srcset="/hb-down.webp" type="image/webp"/><img height="414" width="565" src="/hb-down.png" alt=""/></picture>
-      <picture class="hb-up"><source srcset="/hb-up.webp" type="image/webp"/><img height="414" width="565" src="/hb-up.png" alt=""/></picture>
-    </div></div>
-  </div>
-  <div class="menu-top">
-    <img height="38" width="144" src="/logo-paper.png" alt="Kerala Origins" />
-    <button type="button" class="menu-x">Close</button>
-  </div>
-  <nav class="menu-links" aria-label="Main navigation">
-    <a href="/"><span class="no" aria-hidden="true">01</span>Home<span class="m" lang="ml">തുടക്കം</span></a>
-    <a href="/our-story"><span class="no" aria-hidden="true">02</span>Our community<span class="m" lang="ml">കൂട്ടായ്മ</span></a>
-    <a href="/explore"><span class="no" aria-hidden="true">03</span>Explore Kerala coffee<span class="m" lang="ml">കേരള കാപ്പി</span></a>
-    <a href="/producers"><span class="no" aria-hidden="true">04</span>Meet the producers<span class="m" lang="ml">ഉത്പാദകർ</span></a>
-    <a href="/farmers"><span class="no" aria-hidden="true">05</span>Grower support<span class="m" lang="ml">കർഷകർക്ക്</span></a>
-    <a href="/events" aria-current="page"><span class="no" aria-hidden="true">06</span>Gatherings<span class="m" lang="ml">കൂടിച്ചേരലുകൾ</span></a>
-    <a href="/journal"><span class="no" aria-hidden="true">07</span>Journal<span class="m" lang="ml">വായന</span></a>
-    <a href="/contact"><span class="no" aria-hidden="true">08</span>Join the community<span class="m" lang="ml">കൂടെ ചേരാം</span></a>
-  </nav>
-  
+<div class="wrap">
+<a href="/"><img alt="Kerala Origins" src="/logo-green.png" srcset="/logo-green.png 1x, /logo-green@2x.png 2x, /logo-green@3x.png 3x"/></a>
+<button aria-haspopup="dialog" class="menu-btn">Menu</button>
 </div>
-
-
-
+</nav>
+<div aria-label="Menu" aria-modal="true" class="menu" role="dialog">
+<div aria-hidden="true" class="menu-scene">
+<div class="m-fly"><div class="m-bob">
+<picture class="hb-down"><source srcset="/hb-down.webp" type="image/webp"/><img alt="" src="/hb-down.png"/></picture>
+<picture class="hb-up"><source srcset="/hb-up.webp" type="image/webp"/><img alt="" src="/hb-up.png"/></picture>
+</div></div>
+</div>
+<div class="menu-top">
+<img alt="Kerala Origins" src="/logo-paper.png"/>
+<button class="menu-x">Close</button>
+</div>
+<nav class="menu-links">
+<a href="/"><span class="no">01</span>Home<span class="m" lang="ml">തുടക്കം</span></a>
+<a href="/why-we-exist"><span class="no">02</span>Why We Exist<span class="m" lang="ml">എന്തിന്</span></a>
+<a href="/our-story"><span class="no">03</span>Our Story<span class="m" lang="ml">കഥ</span></a>
+<a href="/farmers"><span class="no">04</span>Farmers<span class="m" lang="ml">കർഷകർ</span></a>
+<a href="/producers"><span class="no">05</span>Producers<span class="m" lang="ml">ഉത്പാദകർ</span></a>
+<a href="/contact"><span class="no">06</span>Contact<span class="m" lang="ml">ബന്ധപ്പെടുക</span></a>
+</nav>
+</div>
 <main id="events-main">
- <header class="wrap gh-opening">
-  <div class="gh-invite">
-    <p class="ko-kicker">Kerala Origins</p>
-    <h1>Coffee tastings</h1><p class="gh-name" lang="ml">കാപ്പിക്കൂട്ടായ്മ</p>
-    <p class="gh-deck">We invite growers to bring their coffee and tell us how they prepared it. Anyone can come and taste along.</p>
-    <div class="gh-links">
-      <a class="btn-max" href="https://wa.me/919847599828?text=Hello%20Kerala%20Origins%2C%20when%20and%20where%20is%20your%20next%20coffee%20tasting%3F">Ask about the next tasting</a>
-    </div>
-    <p class="gh-notice">We haven’t set the next date yet. The link opens a WhatsApp draft.</p>
-  </div>
-  <div class="gh-stack" data-prints role="group" aria-label="Gathering highlights">
- <div class="gh-mount"><div class="gh-reel" tabindex="0" aria-label="Swipe through photographs" role="group">
-  <figure><a href="/kochi-2026#moment-12"><img alt="Guests around both sides of the coffee cupping table at Kerala Origins Kochi." decoding="async" height="481" fetchpriority="high" sizes="(max-width:780px) calc(100vw - 65px), (max-width:1140px) 48vw, 510px" src="/assets/kochi-2026/photo-12-small.webp" srcset="/assets/kochi-2026/photo-12-small.webp 720w, /assets/kochi-2026/photo-12.webp 1536w" width="720"/><span class="gh-caption"><span>Kochi</span><span class="gh-date">10 OCT 2026</span></span></a></figure>
-  <figure><a href="/kozhikode-2026#moment-14"><img alt="Participants sharing a conversation beside cupping bowls on the coffee table." decoding="async" height="1200" loading="lazy" src="/e01-14.webp" width="1500"/><span class="gh-caption"><span>Kozhikode</span><span class="gh-date">11 JUL 2026</span></span></a></figure>
-  <figure><a href="/kochi-2026#moment-13"><img alt="A participant tasting coffee from a cupping spoon as other guests explore the samples." decoding="async" height="481" loading="lazy" sizes="(max-width:780px) calc(100vw - 65px), (max-width:1140px) 48vw, 510px" src="/assets/kochi-2026/photo-13-small.webp" srcset="/assets/kochi-2026/photo-13-small.webp 720w, /assets/kochi-2026/photo-13.webp 1536w" width="720"/><span class="gh-caption"><span>Kochi</span><span class="gh-date">10 OCT 2026</span></span></a></figure>
-  <figure><a href="/kozhikode-2026#moment-1"><img alt="Guests gathered around the counter at Sukoru Specialty Coffee during Kerala Origins Kozhikode." decoding="async" height="1200" loading="lazy" src="/e01-1.webp" width="1500"/><span class="gh-caption"><span>Kozhikode</span><span class="gh-date">11 JUL 2026</span></span></a></figure>
- </div></div><div class="gh-turn" hidden>
-  <button type="button" aria-label="Previous photograph" data-turn="-1"></button>
-  <span class="gh-position" aria-live="polite" aria-atomic="true"></span>
-  <button type="button" aria-label="Next photograph" data-turn="1"></button></div>
- </div>
- </header>
- <section class="wrap gh-timeline" id="timeline" aria-labelledby="timeline-title">
-  <h2 class="ko-section-title" id="timeline-title">Past gatherings</h2>
-  <div class="gh-stops" aria-label="Browse past gatherings">
-   <a href="#kozhikode-2026" id="stop-kozhikode"><span>11 July</span>Kozhikode</a>
-   <a href="#kochi-2026" id="stop-kochi"><span>10 October</span>Kochi</a>
-  </div>
-  <section id="kozhikode-2026" class="gh-panel" aria-labelledby="kozhikode-title">
-    <figure>
-      <a href="/kozhikode-2026#gallery"><img src="/e01-1.webp" width="1500" height="1200" alt="Browse photographs of guests gathered at the counter at Sukoru Specialty Coffee." loading="lazy" /></a>
-      <figcaption>Sukoru Specialty Coffee · <span lang="ml">കോഴിക്കോട്</span></figcaption>
-    </figure>
-    <div>
-      <div class="ko-year-line"><span>11 July 2026 · Calicut</span><span class="ko-status">Completed</span></div>
-      <h3 id="kozhikode-title">Sukoru Specialty Coffee</h3>
-      <p>For our first gathering we tasted coffees from six farms, with growers speaking alongside the brew bar.</p>
-      <div class="gh-choices"><a href="/producers?city=kozhikode#producer-directory">6 farms</a><a href="/kozhikode-2026#gallery">15 photographs</a></div>
-      <a class="btn-max" href="/kozhikode-2026">Kozhikode archive</a>
-    </div>
-  </section>
-  <section id="kochi-2026" class="gh-panel" aria-labelledby="kochi-title">
-    <figure>
-      <a href="/kochi-2026#gallery"><img src="/assets/kochi-2026/photo-13-small.webp" srcset="/assets/kochi-2026/photo-13-small.webp 720w, /assets/kochi-2026/photo-13.webp 1536w" sizes="(max-width:780px) calc(100vw - 44px), (max-width:1140px) 48vw, 536px" width="720" height="481" alt="Browse photographs of guests tasting coffee at Cochin Club." loading="lazy" /></a>
-      <figcaption>Cochin Club · <span lang="ml">കൊച്ചി</span></figcaption>
-    </figure>
-    <div>
-      <div class="ko-year-line"><span>10 October 2026 · Fort Kochi</span><span class="ko-status">Completed</span></div>
-      <h3 id="kochi-title">Cochin Club</h3>
-      <p>In Fort Kochi we tasted a natural Arabica from Munnar and a Robusta from Wayanad fermented with ginger and citrus.</p>
-      <div class="gh-choices"><a href="/producers?city=kochi#producer-directory">11 farms &amp; collaborators</a><a href="/kochi-2026#gallery">20 photographs</a></div>
-      <a class="btn-max" href="/kochi-2026">Kochi archive</a>
-    </div>
-  </section>
- </section>
- <aside class="gh-journal">
-  <div class="wrap">
-    <p class="ko-kicker">From the journal · 7–8 November 2026</p>
-    <a href="/kozhikode-coffee-weekend-2026">A coffee weekend in Kozhikode </a>
-  </div>
- </aside>
- <section class="wrap ko-return gh-follow" aria-labelledby="events-producers">
-   <h2 class="ko-section-title" id="events-producers">Would you like to host or bring coffee?</h2>
-   <p>Tell us about your venue or the coffee you grow. We can work out the details together before you send a sample.</p>
-   <div class="gh-links"><a class="btn-max" href="/producers#submit">Introduce your farm </a><a class="ko-text-link" href="/contact#host">Offer to host</a></div>
- </section>
- </main>
-<footer class="ko-end">
- <div class="wrap">
-  <div class="fgrid">
-   <div class="ko-sign">
-    <a href="/"><img width="144" height="38" src="/logo-paper.png" loading="lazy" alt="Kerala Origins"></a>
-    <p lang="ml">കേരളത്തിന്റെ കാപ്പിക്കൂട്ടായ്മ</p>
-   </div>
-   <nav class="ko-footer-nav" aria-label="More from Kerala Origins">
-    <a href="/our-story">Our community</a>
-    <a href="/explore">Explore coffee</a>
-    <a href="/producers">Producers</a>
-    <a href="/farmers">Grower support</a>
-    <a href="/events">Gatherings</a>
-    <a href="/journal">Journal</a>
-    <a href="/contact">Take part</a>
-    <a href="/contact#faq">FAQs</a>
-   </nav>
-   <div class="ko-address">
-    <a class="f-mail" href="mailto:keralaoriginscoffee@gmail.com">keralaoriginscoffee@gmail.com</a>
-    <a href="https://wa.me/919847599828">WhatsApp &nbsp; +91 98475 99828</a>
-    <a class="ig-link" href="https://www.instagram.com/keralaoriginscoffee/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" style="fill:none;stroke:currentColor;stroke-width:2"/><circle cx="12" cy="12" r="4.6" style="fill:none;stroke:currentColor;stroke-width:2"/><circle cx="17.6" cy="6.4" r="1.4" style="fill:currentColor;stroke:none"/></svg>Kerala Origins Coffee</a>
-   </div>
-  </div>
-  <div class="fbot">
-   <span>&copy; 2026 Kerala Origins</span>
-   <a href="/producers#privacy">Privacy</a>
-  </div>
- </div>
+<header class="ko-events-heading wrap">
+<p class="ko-kicker">Kerala Origins · Events</p>
+<h1>The gatherings.</h1>
+<p>We met in Kozhikode in July and Fort Kochi in October. We’ll post the next date here once it’s confirmed.</p>
+<p class="ko-malayalam" lang="ml">കേരളത്തിന്റെ കാപ്പിക്കഥകൾ</p>
+<div class="ko-heading-registration"><a class="btn-max" data-ko-registration="" href="/kochi-2026#gallery">View Kochi photos</a><span>10 October · 2–6 PM · Fort Kochi</span></div>
+</header>
+<section aria-labelledby="kochi-title" class="ko-current wrap" id="kochi-2026">
+<figure class="ko-poster">
+<img alt="Original Kerala Origins Kochi poster announcing Edition 02 on 10 October 2026, 2–6 PM, at Cochin Club, Fort Kochi" fetchpriority="high" height="1536" src="/assets/events/kochi-2026-poster.webp" width="1228"/>
+<figcaption>Kochi · October 2026</figcaption>
+</figure>
+<div class="ko-event-copy">
+<div class="ko-edition-line"><span>Edition 02</span><span class="ko-status" data-ko-status="">Completed</span></div>
+<h2 id="kochi-title">Kochi.</h2>
+<p class="ko-deck">A tasting at Cochin Club in Fort Kochi.</p>
+<dl class="ko-facts">
+<div><dt>Date</dt><dd><time datetime="2026-10-10T14:00:00+05:30">Saturday, 10 October 2026</time></dd></div>
+<div><dt>Time</dt><dd>2:00–6:00 PM IST</dd></div>
+<div><dt>Venue</dt><dd>Cochin Club, Fort Kochi</dd></div>
+</dl>
+<p>On 10 October, guests tasted coffees from across Kerala. Rose Garden brought two batches of Robusta from Meppadi so people could compare washed and honey processing.</p>
+<p>The tasting is over. The original poster and its registration code are part of the archive.</p>
+<div class="ko-registration">
+<div><a class="btn-max" data-ko-registration="" href="/kochi-2026#gallery">View Kochi photos</a><p class="ko-small">Scan to see all 20 photographs.</p></div>
+<a aria-label="Open the Kochi photo gallery" class="ko-qr" data-ko-registration="" href="/kochi-2026#gallery"><img alt="Scan to open the Kochi photo gallery" height="169" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NSA0NSIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSJ3aGl0ZSIvPjxwYXRoIGQ9Ik00IDRoMXYxaC0xek01IDRoMXYxaC0xek02IDRoMXYxaC0xek03IDRoMXYxaC0xek04IDRoMXYxaC0xek05IDRoMXYxaC0xek0xMCA0aDF2MWgtMXpNMTQgNGgxdjFoLTF6TTE2IDRoMXYxaC0xek0xNyA0aDF2MWgtMXpNMTggNGgxdjFoLTF6TTE5IDRoMXYxaC0xek0yMSA0aDF2MWgtMXpNMjcgNGgxdjFoLTF6TTMyIDRoMXYxaC0xek0zNCA0aDF2MWgtMXpNMzUgNGgxdjFoLTF6TTM2IDRoMXYxaC0xek0zNyA0aDF2MWgtMXpNMzggNGgxdjFoLTF6TTM5IDRoMXYxaC0xek00MCA0aDF2MWgtMXpNNCA1aDF2MWgtMXpNMTAgNWgxdjFoLTF6TTEyIDVoMXYxaC0xek0xNCA1aDF2MWgtMXpNMTcgNWgxdjFoLTF6TTE4IDVoMXYxaC0xek0xOSA1aDF2MWgtMXpNMjAgNWgxdjFoLTF6TTIxIDVoMXYxaC0xek0yNCA1aDF2MWgtMXpNMjUgNWgxdjFoLTF6TTI2IDVoMXYxaC0xek0yOCA1aDF2MWgtMXpNMjkgNWgxdjFoLTF6TTMxIDVoMXYxaC0xek0zNCA1aDF2MWgtMXpNNDAgNWgxdjFoLTF6TTQgNmgxdjFoLTF6TTYgNmgxdjFoLTF6TTcgNmgxdjFoLTF6TTggNmgxdjFoLTF6TTEwIDZoMXYxaC0xek0xNiA2aDF2MWgtMXpNMTcgNmgxdjFoLTF6TTE5IDZoMXYxaC0xek0yMSA2aDF2MWgtMXpNMjIgNmgxdjFoLTF6TTI1IDZoMXYxaC0xek0zMCA2aDF2MWgtMXpNMzIgNmgxdjFoLTF6TTM0IDZoMXYxaC0xek0zNiA2aDF2MWgtMXpNMzcgNmgxdjFoLTF6TTM4IDZoMXYxaC0xek00MCA2aDF2MWgtMXpNNCA3aDF2MWgtMXpNNiA3aDF2MWgtMXpNNyA3aDF2MWgtMXpNOCA3aDF2MWgtMXpNMTAgN2gxdjFoLTF6TTEyIDdoMXYxaC0xek0xMyA3aDF2MWgtMXpNMTQgN2gxdjFoLTF6TTE2IDdoMXYxaC0xek0xOCA3aDF2MWgtMXpNMTkgN2gxdjFoLTF6TTI2IDdoMXYxaC0xek0yNyA3aDF2MWgtMXpNMjggN2gxdjFoLTF6TTI5IDdoMXYxaC0xek0zMCA3aDF2MWgtMXpNMzQgN2gxdjFoLTF6TTM2IDdoMXYxaC0xek0zNyA3aDF2MWgtMXpNMzggN2gxdjFoLTF6TTQwIDdoMXYxaC0xek00IDhoMXYxaC0xek02IDhoMXYxaC0xek03IDhoMXYxaC0xek04IDhoMXYxaC0xek0xMCA4aDF2MWgtMXpNMTMgOGgxdjFoLTF6TTE5IDhoMXYxaC0xek0yMCA4aDF2MWgtMXpNMjIgOGgxdjFoLTF6TTI0IDhoMXYxaC0xek0yNSA4aDF2MWgtMXpNMjcgOGgxdjFoLTF6TTI5IDhoMXYxaC0xek0zNCA4aDF2MWgtMXpNMzYgOGgxdjFoLTF6TTM3IDhoMXYxaC0xek0zOCA4aDF2MWgtMXpNNDAgOGgxdjFoLTF6TTQgOWgxdjFoLTF6TTEwIDloMXYxaC0xek0xMiA5aDF2MWgtMXpNMTMgOWgxdjFoLTF6TTE1IDloMXYxaC0xek0xNiA5aDF2MWgtMXpNMjIgOWgxdjFoLTF6TTIzIDloMXYxaC0xek0yNSA5aDF2MWgtMXpNMjYgOWgxdjFoLTF6TTI5IDloMXYxaC0xek0zMCA5aDF2MWgtMXpNMzEgOWgxdjFoLTF6TTMyIDloMXYxaC0xek0zNCA5aDF2MWgtMXpNNDAgOWgxdjFoLTF6TTQgMTBoMXYxaC0xek01IDEwaDF2MWgtMXpNNiAxMGgxdjFoLTF6TTcgMTBoMXYxaC0xek04IDEwaDF2MWgtMXpNOSAxMGgxdjFoLTF6TTEwIDEwaDF2MWgtMXpNMTIgMTBoMXYxaC0xek0xNCAxMGgxdjFoLTF6TTE2IDEwaDF2MWgtMXpNMTggMTBoMXYxaC0xek0yMCAxMGgxdjFoLTF6TTIyIDEwaDF2MWgtMXpNMjQgMTBoMXYxaC0xek0yNiAxMGgxdjFoLTF6TTI4IDEwaDF2MWgtMXpNMzAgMTBoMXYxaC0xek0zMiAxMGgxdjFoLTF6TTM0IDEwaDF2MWgtMXpNMzUgMTBoMXYxaC0xek0zNiAxMGgxdjFoLTF6TTM3IDEwaDF2MWgtMXpNMzggMTBoMXYxaC0xek0zOSAxMGgxdjFoLTF6TTQwIDEwaDF2MWgtMXpNMTMgMTFoMXYxaC0xek0xNCAxMWgxdjFoLTF6TTE1IDExaDF2MWgtMXpNMTggMTFoMXYxaC0xek0yMCAxMWgxdjFoLTF6TTIzIDExaDF2MWgtMXpNMjQgMTFoMXYxaC0xek0yNSAxMWgxdjFoLTF6TTI2IDExaDF2MWgtMXpNMjggMTFoMXYxaC0xek0zMCAxMWgxdjFoLTF6TTMxIDExaDF2MWgtMXpNMzIgMTFoMXYxaC0xek00IDEyaDF2MWgtMXpNNSAxMmgxdjFoLTF6TTYgMTJoMXYxaC0xek03IDEyaDF2MWgtMXpNOCAxMmgxdjFoLTF6TTEwIDEyaDF2MWgtMXpNMTEgMTJoMXYxaC0xek0xMiAxMmgxdjFoLTF6TTEzIDEyaDF2MWgtMXpNMTUgMTJoMXYxaC0xek0yMCAxMmgxdjFoLTF6TTIyIDEyaDF2MWgtMXpNMjMgMTJoMXYxaC0xek0yNCAxMmgxdjFoLTF6TTI2IDEyaDF2MWgtMXpNMjggMTJoMXYxaC0xek0yOSAxMmgxdjFoLTF6TTMwIDEyaDF2MWgtMXpNMzEgMTJoMXYxaC0xek0zMyAxMmgxdjFoLTF6TTM1IDEyaDF2MWgtMXpNMzcgMTJoMXYxaC0xek0zOSAxMmgxdjFoLTF6TTYgMTNoMXYxaC0xek03IDEzaDF2MWgtMXpNOCAxM2gxdjFoLTF6TTExIDEzaDF2MWgtMXpNMTMgMTNoMXYxaC0xek0xNCAxM2gxdjFoLTF6TTE2IDEzaDF2MWgtMXpNMTcgMTNoMXYxaC0xek0xOCAxM2gxdjFoLTF6TTE5IDEzaDF2MWgtMXpNMjEgMTNoMXYxaC0xek0yNSAxM2gxdjFoLTF6TTI2IDEzaDF2MWgtMXpNMjcgMTNoMXYxaC0xek0yOSAxM2gxdjFoLTF6TTMyIDEzaDF2MWgtMXpNMzUgMTNoMXYxaC0xek0zNyAxM2gxdjFoLTF6TTM4IDEzaDF2MWgtMXpNMzkgMTNoMXYxaC0xek00IDE0aDF2MWgtMXpNNSAxNGgxdjFoLTF6TTcgMTRoMXYxaC0xek05IDE0aDF2MWgtMXpNMTAgMTRoMXYxaC0xek0xMSAxNGgxdjFoLTF6TTEyIDE0aDF2MWgtMXpNMTMgMTRoMXYxaC0xek0xNyAxNGgxdjFoLTF6TTE4IDE0aDF2MWgtMXpNMTkgMTRoMXYxaC0xek0yMCAxNGgxdjFoLTF6TTIxIDE0aDF2MWgtMXpNMjQgMTRoMXYxaC0xek0zMCAxNGgxdjFoLTF6TTMxIDE0aDF2MWgtMXpNMzIgMTRoMXYxaC0xek0zMyAxNGgxdjFoLTF6TTM1IDE0aDF2MWgtMXpNMzcgMTRoMXYxaC0xek0zOCAxNGgxdjFoLTF6TTQwIDE0aDF2MWgtMXpNNCAxNWgxdjFoLTF6TTUgMTVoMXYxaC0xek02IDE1aDF2MWgtMXpNNyAxNWgxdjFoLTF6TTggMTVoMXYxaC0xek05IDE1aDF2MWgtMXpNMTEgMTVoMXYxaC0xek0xMiAxNWgxdjFoLTF6TTEzIDE1aDF2MWgtMXpNMTYgMTVoMXYxaC0xek0xNyAxNWgxdjFoLTF6TTE5IDE1aDF2MWgtMXpNMjEgMTVoMXYxaC0xek0yMiAxNWgxdjFoLTF6TTI1IDE1aDF2MWgtMXpNMjcgMTVoMXYxaC0xek0zMCAxNWgxdjFoLTF6TTMxIDE1aDF2MWgtMXpNMzIgMTVoMXYxaC0xek0zMyAxNWgxdjFoLTF6TTM3IDE1aDF2MWgtMXpNMzkgMTVoMXYxaC0xek02IDE2aDF2MWgtMXpNNyAxNmgxdjFoLTF6TTggMTZoMXYxaC0xek0xMCAxNmgxdjFoLTF6TTExIDE2aDF2MWgtMXpNMTMgMTZoMXYxaC0xek0xNiAxNmgxdjFoLTF6TTE4IDE2aDF2MWgtMXpNMTkgMTZoMXYxaC0xek0yNiAxNmgxdjFoLTF6TTI4IDE2aDF2MWgtMXpNMjkgMTZoMXYxaC0xek0zMSAxNmgxdjFoLTF6TTMzIDE2aDF2MWgtMXpNMzQgMTZoMXYxaC0xek0zNiAxNmgxdjFoLTF6TTM3IDE2aDF2MWgtMXpNMzggMTZoMXYxaC0xek00MCAxNmgxdjFoLTF6TTQgMTdoMXYxaC0xek01IDE3aDF2MWgtMXpNOCAxN2gxdjFoLTF6TTkgMTdoMXYxaC0xek0xMSAxN2gxdjFoLTF6TTEyIDE3aDF2MWgtMXpNMTQgMTdoMXYxaC0xek0xOSAxN2gxdjFoLTF6TTIwIDE3aDF2MWgtMXpNMjIgMTdoMXYxaC0xek0yNCAxN2gxdjFoLTF6TTI2IDE3aDF2MWgtMXpNMjcgMTdoMXYxaC0xek0yOSAxN2gxdjFoLTF6TTMyIDE3aDF2MWgtMXpNMzMgMTdoMXYxaC0xek0zNSAxN2gxdjFoLTF6TTM4IDE3aDF2MWgtMXpNMzkgMTdoMXYxaC0xek01IDE4aDF2MWgtMXpNNiAxOGgxdjFoLTF6TTggMThoMXYxaC0xek0xMCAxOGgxdjFoLTF6TTExIDE4aDF2MWgtMXpNMTIgMThoMXYxaC0xek0xNSAxOGgxdjFoLTF6TTE2IDE4aDF2MWgtMXpNMjIgMThoMXYxaC0xek0yMyAxOGgxdjFoLTF6TTI1IDE4aDF2MWgtMXpNMjkgMThoMXYxaC0xek0zMCAxOGgxdjFoLTF6TTMxIDE4aDF2MWgtMXpNMzQgMThoMXYxaC0xek0zOCAxOGgxdjFoLTF6TTM5IDE4aDF2MWgtMXpNNDAgMThoMXYxaC0xek01IDE5aDF2MWgtMXpNMTQgMTloMXYxaC0xek0xNSAxOWgxdjFoLTF6TTE4IDE5aDF2MWgtMXpNMjAgMTloMXYxaC0xek0yMyAxOWgxdjFoLTF6TTI0IDE5aDF2MWgtMXpNMjUgMTloMXYxaC0xek0yNiAxOWgxdjFoLTF6TTI3IDE5aDF2MWgtMXpNMjggMTloMXYxaC0xek0zMCAxOWgxdjFoLTF6TTMyIDE5aDF2MWgtMXpNMzUgMTloMXYxaC0xek0zNiAxOWgxdjFoLTF6TTM3IDE5aDF2MWgtMXpNNDAgMTloMXYxaC0xek00IDIwaDF2MWgtMXpNNiAyMGgxdjFoLTF6TTcgMjBoMXYxaC0xek04IDIwaDF2MWgtMXpNOSAyMGgxdjFoLTF6TTEwIDIwaDF2MWgtMXpNMTEgMjBoMXYxaC0xek0xMyAyMGgxdjFoLTF6TTE0IDIwaDF2MWgtMXpNMTUgMjBoMXYxaC0xek0yMCAyMGgxdjFoLTF6TTIyIDIwaDF2MWgtMXpNMjMgMjBoMXYxaC0xek0yNCAyMGgxdjFoLTF6TTI1IDIwaDF2MWgtMXpNMjggMjBoMXYxaC0xek0yOSAyMGgxdjFoLTF6TTMwIDIwaDF2MWgtMXpNMzEgMjBoMXYxaC0xek0zMyAyMGgxdjFoLTF6TTM0IDIwaDF2MWgtMXpNMzYgMjBoMXYxaC0xek0zNyAyMGgxdjFoLTF6TTM4IDIwaDF2MWgtMXpNNDAgMjBoMXYxaC0xek00IDIxaDF2MWgtMXpNNiAyMWgxdjFoLTF6TTggMjFoMXYxaC0xek0xMSAyMWgxdjFoLTF6TTEyIDIxaDF2MWgtMXpNMTMgMjFoMXYxaC0xek0xNiAyMWgxdjFoLTF6TTE3IDIxaDF2MWgtMXpNMTggMjFoMXYxaC0xek0xOSAyMWgxdjFoLTF6TTIxIDIxaDF2MWgtMXpNMjcgMjFoMXYxaC0xek0yOCAyMWgxdjFoLTF6TTI5IDIxaDF2MWgtMXpNMzIgMjFoMXYxaC0xek0zNSAyMWgxdjFoLTF6TTM4IDIxaDF2MWgtMXpNMzkgMjFoMXYxaC0xek01IDIyaDF2MWgtMXpNOCAyMmgxdjFoLTF6TTkgMjJoMXYxaC0xek0xMCAyMmgxdjFoLTF6TTExIDIyaDF2MWgtMXpNMTIgMjJoMXYxaC0xek0xMyAyMmgxdjFoLTF6TTE3IDIyaDF2MWgtMXpNMTggMjJoMXYxaC0xek0xOSAyMmgxdjFoLTF6TTIwIDIyaDF2MWgtMXpNMjEgMjJoMXYxaC0xek0yNCAyMmgxdjFoLTF6TTI2IDIyaDF2MWgtMXpNMjggMjJoMXYxaC0xek0yOSAyMmgxdjFoLTF6TTMxIDIyaDF2MWgtMXpNMzUgMjJoMXYxaC0xek0zOCAyMmgxdjFoLTF6TTM5IDIyaDF2MWgtMXpNNDAgMjJoMXYxaC0xek00IDIzaDF2MWgtMXpNNyAyM2gxdjFoLTF6TTggMjNoMXYxaC0xek05IDIzaDF2MWgtMXpNMTIgMjNoMXYxaC0xek0xMyAyM2gxdjFoLTF6TTE0IDIzaDF2MWgtMXpNMTYgMjNoMXYxaC0xek0xNyAyM2gxdjFoLTF6TTE5IDIzaDF2MWgtMXpNMjEgMjNoMXYxaC0xek0yMiAyM2gxdjFoLTF6TTI3IDIzaDF2MWgtMXpNMzAgMjNoMXYxaC0xek0zMiAyM2gxdjFoLTF6TTMzIDIzaDF2MWgtMXpNMzQgMjNoMXYxaC0xek00MCAyM2gxdjFoLTF6TTUgMjRoMXYxaC0xek02IDI0aDF2MWgtMXpNNyAyNGgxdjFoLTF6TTggMjRoMXYxaC0xek05IDI0aDF2MWgtMXpNMTAgMjRoMXYxaC0xek0xNCAyNGgxdjFoLTF6TTE2IDI0aDF2MWgtMXpNMTggMjRoMXYxaC0xek0xOSAyNGgxdjFoLTF6TTI1IDI0aDF2MWgtMXpNMjYgMjRoMXYxaC0xek0yOSAyNGgxdjFoLTF6TTMwIDI0aDF2MWgtMXpNMzEgMjRoMXYxaC0xek0zMyAyNGgxdjFoLTF6TTM0IDI0aDF2MWgtMXpNMzYgMjRoMXYxaC0xek0zOCAyNGgxdjFoLTF6TTM5IDI0aDF2MWgtMXpNNDAgMjRoMXYxaC0xek00IDI1aDF2MWgtMXpNNSAyNWgxdjFoLTF6TTcgMjVoMXYxaC0xek0xMSAyNWgxdjFoLTF6TTEzIDI1aDF2MWgtMXpNMTkgMjVoMXYxaC0xek0yMCAyNWgxdjFoLTF6TTIyIDI1aDF2MWgtMXpNMjQgMjVoMXYxaC0xek0yNSAyNWgxdjFoLTF6TTI3IDI1aDF2MWgtMXpNMjggMjVoMXYxaC0xek0yOSAyNWgxdjFoLTF6TTMyIDI1aDF2MWgtMXpNMzUgMjVoMXYxaC0xek0zOSAyNWgxdjFoLTF6TTQgMjZoMXYxaC0xek02IDI2aDF2MWgtMXpNNyAyNmgxdjFoLTF6TTggMjZoMXYxaC0xek05IDI2aDF2MWgtMXpNMTAgMjZoMXYxaC0xek0xMSAyNmgxdjFoLTF6TTEyIDI2aDF2MWgtMXpNMTMgMjZoMXYxaC0xek0xNSAyNmgxdjFoLTF6TTE2IDI2aDF2MWgtMXpNMjIgMjZoMXYxaC0xek0yMyAyNmgxdjFoLTF6TTI1IDI2aDF2MWgtMXpNMjggMjZoMXYxaC0xek0yOSAyNmgxdjFoLTF6TTMwIDI2aDF2MWgtMXpNMzEgMjZoMXYxaC0xek0zMiAyNmgxdjFoLTF6TTMzIDI2aDF2MWgtMXpNMzQgMjZoMXYxaC0xek0zNiAyNmgxdjFoLTF6TTM4IDI2aDF2MWgtMXpNMzkgMjZoMXYxaC0xek00MCAyNmgxdjFoLTF6TTUgMjdoMXYxaC0xek03IDI3aDF2MWgtMXpNMTEgMjdoMXYxaC0xek0xMyAyN2gxdjFoLTF6TTE1IDI3aDF2MWgtMXpNMTggMjdoMXYxaC0xek0yMCAyN2gxdjFoLTF6TTIzIDI3aDF2MWgtMXpNMjQgMjdoMXYxaC0xek0yNSAyN2gxdjFoLTF6TTI2IDI3aDF2MWgtMXpNMjcgMjdoMXYxaC0xek0yOCAyN2gxdjFoLTF6TTMwIDI3aDF2MWgtMXpNMzIgMjdoMXYxaC0xek0zMyAyN2gxdjFoLTF6TTQwIDI3aDF2MWgtMXpNNCAyOGgxdjFoLTF6TTUgMjhoMXYxaC0xek02IDI4aDF2MWgtMXpNMTAgMjhoMXYxaC0xek0xMSAyOGgxdjFoLTF6TTEyIDI4aDF2MWgtMXpNMTMgMjhoMXYxaC0xek0xNSAyOGgxdjFoLTF6TTIwIDI4aDF2MWgtMXpNMjIgMjhoMXYxaC0xek0yMyAyOGgxdjFoLTF6TTI0IDI4aDF2MWgtMXpNMjUgMjhoMXYxaC0xek0yOSAyOGgxdjFoLTF6TTMwIDI4aDF2MWgtMXpNMzMgMjhoMXYxaC0xek0zNCAyOGgxdjFoLTF6TTM1IDI4aDF2MWgtMXpNMzYgMjhoMXYxaC0xek0zOCAyOGgxdjFoLTF6TTM5IDI4aDF2MWgtMXpNNDAgMjhoMXYxaC0xek00IDI5aDF2MWgtMXpNNSAyOWgxdjFoLTF6TTggMjloMXYxaC0xek0xMiAyOWgxdjFoLTF6TTE0IDI5aDF2MWgtMXpNMTYgMjloMXYxaC0xek0xNyAyOWgxdjFoLTF6TTE4IDI5aDF2MWgtMXpNMTkgMjloMXYxaC0xek0yMSAyOWgxdjFoLTF6TTI2IDI5aDF2MWgtMXpNMjcgMjloMXYxaC0xek0yOCAyOWgxdjFoLTF6TTMyIDI5aDF2MWgtMXpNMzUgMjloMXYxaC0xek0zOSAyOWgxdjFoLTF6TTQgMzBoMXYxaC0xek02IDMwaDF2MWgtMXpNOSAzMGgxdjFoLTF6TTEwIDMwaDF2MWgtMXpNMTEgMzBoMXYxaC0xek0xMiAzMGgxdjFoLTF6TTEzIDMwaDF2MWgtMXpNMTcgMzBoMXYxaC0xek0xOCAzMGgxdjFoLTF6TTE5IDMwaDF2MWgtMXpNMjAgMzBoMXYxaC0xek0yMSAzMGgxdjFoLTF6TTI0IDMwaDF2MWgtMXpNMjYgMzBoMXYxaC0xek0yOCAzMGgxdjFoLTF6TTI5IDMwaDF2MWgtMXpNMzEgMzBoMXYxaC0xek0zMiAzMGgxdjFoLTF6TTM1IDMwaDF2MWgtMXpNMzggMzBoMXYxaC0xek0zOSAzMGgxdjFoLTF6TTQwIDMwaDF2MWgtMXpNNCAzMWgxdjFoLTF6TTcgMzFoMXYxaC0xek04IDMxaDF2MWgtMXpNMTEgMzFoMXYxaC0xek0xMiAzMWgxdjFoLTF6TTEzIDMxaDF2MWgtMXpNMTYgMzFoMXYxaC0xek0xNyAzMWgxdjFoLTF6TTE5IDMxaDF2MWgtMXpNMjEgMzFoMXYxaC0xek0yMiAzMWgxdjFoLTF6TTI4IDMxaDF2MWgtMXpNMzAgMzFoMXYxaC0xek0zMyAzMWgxdjFoLTF6TTM0IDMxaDF2MWgtMXpNMzUgMzFoMXYxaC0xek00MCAzMWgxdjFoLTF6TTQgMzJoMXYxaC0xek0xMCAzMmgxdjFoLTF6TTEyIDMyaDF2MWgtMXpNMTMgMzJoMXYxaC0xek0xNiAzMmgxdjFoLTF6TTE4IDMyaDF2MWgtMXpNMTkgMzJoMXYxaC0xek0yNSAzMmgxdjFoLTF6TTI2IDMyaDF2MWgtMXpNMjkgMzJoMXYxaC0xek0zMCAzMmgxdjFoLTF6TTMxIDMyaDF2MWgtMXpNMzIgMzJoMXYxaC0xek0zMyAzMmgxdjFoLTF6TTM0IDMyaDF2MWgtMXpNMzUgMzJoMXYxaC0xek0zNiAzMmgxdjFoLTF6TTM4IDMyaDF2MWgtMXpNMTIgMzNoMXYxaC0xek0xNCAzM2gxdjFoLTF6TTE5IDMzaDF2MWgtMXpNMjAgMzNoMXYxaC0xek0yMiAzM2gxdjFoLTF6TTI0IDMzaDF2MWgtMXpNMjUgMzNoMXYxaC0xek0yNyAzM2gxdjFoLTF6TTI4IDMzaDF2MWgtMXpNMjkgMzNoMXYxaC0xek0zMSAzM2gxdjFoLTF6TTMyIDMzaDF2MWgtMXpNMzYgMzNoMXYxaC0xek00IDM0aDF2MWgtMXpNNSAzNGgxdjFoLTF6TTYgMzRoMXYxaC0xek03IDM0aDF2MWgtMXpNOCAzNGgxdjFoLTF6TTkgMzRoMXYxaC0xek0xMCAzNGgxdjFoLTF6TTEyIDM0aDF2MWgtMXpNMTMgMzRoMXYxaC0xek0xNCAzNGgxdjFoLTF6TTE1IDM0aDF2MWgtMXpNMTYgMzRoMXYxaC0xek0yMiAzNGgxdjFoLTF6TTIzIDM0aDF2MWgtMXpNMjUgMzRoMXYxaC0xek0yOCAzNGgxdjFoLTF6TTMyIDM0aDF2MWgtMXpNMzQgMzRoMXYxaC0xek0zNiAzNGgxdjFoLTF6TTM4IDM0aDF2MWgtMXpNMzkgMzRoMXYxaC0xek00MCAzNGgxdjFoLTF6TTQgMzVoMXYxaC0xek0xMCAzNWgxdjFoLTF6TTE0IDM1aDF2MWgtMXpNMTUgMzVoMXYxaC0xek0xOCAzNWgxdjFoLTF6TTIwIDM1aDF2MWgtMXpNMjMgMzVoMXYxaC0xek0yNCAzNWgxdjFoLTF6TTI1IDM1aDF2MWgtMXpNMjYgMzVoMXYxaC0xek0yNyAzNWgxdjFoLTF6TTI4IDM1aDF2MWgtMXpNMzIgMzVoMXYxaC0xek0zNiAzNWgxdjFoLTF6TTM3IDM1aDF2MWgtMXpNNCAzNmgxdjFoLTF6TTYgMzZoMXYxaC0xek03IDM2aDF2MWgtMXpNOCAzNmgxdjFoLTF6TTEwIDM2aDF2MWgtMXpNMTIgMzZoMXYxaC0xek0xMyAzNmgxdjFoLTF6TTE1IDM2aDF2MWgtMXpNMjAgMzZoMXYxaC0xek0yMiAzNmgxdjFoLTF6TTIzIDM2aDF2MWgtMXpNMjQgMzZoMXYxaC0xek0yNSAzNmgxdjFoLTF6TTI5IDM2aDF2MWgtMXpNMzAgMzZoMXYxaC0xek0zMSAzNmgxdjFoLTF6TTMyIDM2aDF2MWgtMXpNMzMgMzZoMXYxaC0xek0zNCAzNmgxdjFoLTF6TTM1IDM2aDF2MWgtMXpNMzYgMzZoMXYxaC0xek0zNyAzNmgxdjFoLTF6TTM4IDM2aDF2MWgtMXpNMzkgMzZoMXYxaC0xek00MCAzNmgxdjFoLTF6TTQgMzdoMXYxaC0xek02IDM3aDF2MWgtMXpNNyAzN2gxdjFoLTF6TTggMzdoMXYxaC0xek0xMCAzN2gxdjFoLTF6TTEyIDM3aDF2MWgtMXpNMTQgMzdoMXYxaC0xek0xNiAzN2gxdjFoLTF6TTE3IDM3aDF2MWgtMXpNMTggMzdoMXYxaC0xek0xOSAzN2gxdjFoLTF6TTIxIDM3aDF2MWgtMXpNMjYgMzdoMXYxaC0xek0yNyAzN2gxdjFoLTF6TTI4IDM3aDF2MWgtMXpNMjkgMzdoMXYxaC0xek0zMiAzN2gxdjFoLTF6TTMzIDM3aDF2MWgtMXpNMzQgMzdoMXYxaC0xek0zNiAzN2gxdjFoLTF6TTM4IDM3aDF2MWgtMXpNMzkgMzdoMXYxaC0xek00IDM4aDF2MWgtMXpNNiAzOGgxdjFoLTF6TTcgMzhoMXYxaC0xek04IDM4aDF2MWgtMXpNMTAgMzhoMXYxaC0xek0xMiAzOGgxdjFoLTF6TTE0IDM4aDF2MWgtMXpNMTcgMzhoMXYxaC0xek0xOCAzOGgxdjFoLTF6TTE5IDM4aDF2MWgtMXpNMjAgMzhoMXYxaC0xek0yMSAzOGgxdjFoLTF6TTI0IDM4aDF2MWgtMXpNMjYgMzhoMXYxaC0xek0zMSAzOGgxdjFoLTF6TTM1IDM4aDF2MWgtMXpNMzcgMzhoMXYxaC0xek0zOCAzOGgxdjFoLTF6TTQwIDM4aDF2MWgtMXpNNCAzOWgxdjFoLTF6TTEwIDM5aDF2MWgtMXpNMTIgMzloMXYxaC0xek0xNCAzOWgxdjFoLTF6TTE2IDM5aDF2MWgtMXpNMTcgMzloMXYxaC0xek0xOSAzOWgxdjFoLTF6TTIxIDM5aDF2MWgtMXpNMjIgMzloMXYxaC0xek0zMCAzOWgxdjFoLTF6TTMyIDM5aDF2MWgtMXpNMzMgMzloMXYxaC0xek0zNSAzOWgxdjFoLTF6TTM2IDM5aDF2MWgtMXpNNDAgMzloMXYxaC0xek00IDQwaDF2MWgtMXpNNSA0MGgxdjFoLTF6TTYgNDBoMXYxaC0xek03IDQwaDF2MWgtMXpNOCA0MGgxdjFoLTF6TTkgNDBoMXYxaC0xek0xMCA0MGgxdjFoLTF6TTEyIDQwaDF2MWgtMXpNMTYgNDBoMXYxaC0xek0xOCA0MGgxdjFoLTF6TTE5IDQwaDF2MWgtMXpNMjUgNDBoMXYxaC0xek0yNiA0MGgxdjFoLTF6TTI3IDQwaDF2MWgtMXpNMjggNDBoMXYxaC0xek0yOSA0MGgxdjFoLTF6TTM2IDQwaDF2MWgtMXpNMzcgNDBoMXYxaC0xek0zOCA0MGgxdjFoLTF6TTM5IDQwaDF2MWgtMXpNNDAgNDBoMXYxaC0xeiIvPjwvc3ZnPg==" width="169"/><span>Scan for photos</span></a>
+</div>
+<p class="ko-presenter">Sample roasting by Bermito Coffee Roasters.</p>
+</div>
+</section>
+<section aria-labelledby="lineup-title" class="ko-lineup wrap" id="kochi-producers">
+<p class="ko-kicker">Kochi · Producers and collaborators</p>
+<div class="ko-lineup-heading"><h2 id="lineup-title">At the Kochi table.</h2><a class="ko-text-link" href="/producers#producer-directory">Explore the producer directory</a></div>
+<p class="ko-lineup-deck">Eleven farms and collaborators took part at Cochin Club.</p>
+<ul class="ko-lineup-grid">
+<li><a href="/producers#woodlands-estate"><span>Woodlands Estate</span><small>Co-ferments</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#pampadumpara-estate"><span>Pampadumpara Estate</span><small>Arabica · Washed</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#vernacular"><span>Vernacular</span><small>Robusta · Anaerobic</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#koffykraft"><span>KoffyKraft</span><small>Small-batch roasting</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#windermere-estate"><span>Windermere Estate</span><small>Arabica · Natural</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#rose-garden"><span>Rose Garden</span><small>Robusta · Washed · Honey</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#on-ground"><span>On Ground</span><small>Coffee collaborator</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#silent-valley-coffee"><span>Silent Valley Coffee</span><small>Arabica · Robusta · Anoxic</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#terra-vagamon-conservancy"><span>Terra Vagamon Conservancy</span><small>Arabica · Robusta · Excelsa</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#poabs-seethargundu"><span>Poabs Seethargundu</span><small>Arabica · Washed</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+<li><a href="/producers#kuruvinakunnel-estate"><span>Kuruvinakunnel Estate</span><small>Farm collaborator</small><span aria-hidden="true" class="ko-producer-arrow">→</span></a></li>
+</ul>
+</section>
+<section aria-labelledby="kozhikode-title" class="ko-archive" id="kozhikode-2026">
+<div class="wrap ko-archive-grid">
+<div class="ko-event-copy">
+<div class="ko-edition-line"><span>Edition 01 · Archive</span><span class="ko-status ko-completed">Completed</span></div>
+<h2 id="kozhikode-title">It started in<br/>Kozhikode.</h2>
+<dl class="ko-facts">
+<div><dt>Date</dt><dd><time datetime="2026-07-11T14:00:00+05:30">Saturday, 11 July 2026</time></dd></div>
+<div><dt>Time</dt><dd>2:00–5:00 PM IST</dd></div>
+<div><dt>Venue</dt><dd>Sukoru Specialty Coffee, Calicut</dd></div>
+</dl>
+<p>At Sukoru, guests tried Arabica, Robusta and Excelsa at the cupping table and the brew bar.</p>
+<p>Coffee came from <a href="/producers#windermere-estate">Windermere Estate</a>, <a href="/producers#on-ground">On Ground Farm</a>, <a href="/producers#silent-valley-coffee">Silent Valley Estate</a>, <a href="/producers#terra-vagamon-conservancy">Terra Vagamon Conservancy</a>, <a href="/producers#krishnagiri-estate">Krishnagiri Estate</a> and <a href="/producers#puliyarmala-estate">Puliyarmala Estate</a>.</p>
+<p class="ko-programme"><a href="/kozhikode-2026#gallery">View the 15 photographs from Sukoru</a></p>
+<a class="ko-text-link" href="/kozhikode-2026">See the Kozhikode programme</a>
+</div>
+<figure class="ko-poster ko-archive-poster">
+<img alt="Original Kerala Origins Edition 01 poster for 11 July 2026 at Sukoru Specialty Coffee in Calicut, featuring coffee cupping, producer talks and a brew bar" height="1254" loading="lazy" src="/assets/events/kozhikode-2026-poster.webp" width="1254"/>
+<figcaption>Original Edition 01 poster. This event has ended; registration is closed.</figcaption>
+</figure>
+</div>
+</section>
+</main>
+<footer>
+<div aria-hidden="true" class="f-stars"><i style="top:18.2%;left:16.4%;--s:2.2px;--d:3.7s;--dl:3.2s;--o:0.63"></i><i style="top:6.6%;left:48.2%;--s:1.4px;--d:5.0s;--dl:0.4s;--o:0.5"></i><i style="top:22.7%;left:76.6%;--s:1.5px;--d:4.2s;--dl:3.8s;--o:0.92"></i><i style="top:29.4%;left:38.3%;--s:2.6px;--d:3.6s;--dl:5.2s;--o:0.59"></i><i style="top:10.3%;left:13.5%;--s:1.8px;--d:6.5s;--dl:1.1s;--o:0.74"></i><i style="top:32.1%;left:36.1%;--s:2.1px;--d:3.6s;--dl:0.4s;--o:0.55"></i><i style="top:33.9%;left:41.1%;--s:1.8px;--d:5.6s;--dl:2.7s;--o:0.6"></i><i style="top:14.7%;left:54.1%;--s:2.0px;--d:6.7s;--dl:4.4s;--o:0.59"></i><i style="top:47.1%;left:13.5%;--s:1.9px;--d:6.3s;--dl:0.9s;--o:0.69"></i><i style="top:5.7%;left:62.5%;--s:2.3px;--d:5.6s;--dl:5.3s;--o:0.61"></i><i style="top:34.6%;left:55.9%;--s:2.1px;--d:5.1s;--dl:5.0s;--o:0.92"></i><i style="top:24.9%;left:62.1%;--s:1.5px;--d:6.1s;--dl:3.9s;--o:0.95"></i><i style="top:40.2%;left:28.3%;--s:1.9px;--d:5.9s;--dl:0.1s;--o:0.68"></i><i style="top:11.4%;left:13.4%;--s:1.5px;--d:6.3s;--dl:0.8s;--o:0.57"></i><i style="top:21.2%;left:80.6%;--s:1.5px;--d:5.1s;--dl:3.3s;--o:0.89"></i><i style="top:16.3%;left:40.0%;--s:1.8px;--d:6.8s;--dl:5.7s;--o:0.53"></i><i style="top:11.8%;left:23.6%;--s:1.7px;--d:5.2s;--dl:3.5s;--o:0.58"></i><i style="top:4.2%;left:40.3%;--s:1.8px;--d:5.6s;--dl:5.7s;--o:0.8"></i></div>
+<div class="wrap">
+<div class="fgrid">
+<div>
+<h4>Kerala Origins</h4>
+<p style="max-width:34ch">Kerala coffee growers, roasters, brewers and drinkers who meet to taste the harvest together.</p>
+<p lang="ml" style="margin-top:12px;color:var(--turmeric);font-family:var(--mal)">കേരളത്തിന്റെ കാപ്പിക്കഥകൾ</p>
+</div>
+<div>
+<h4>Pages</h4>
+<a href="/why-we-exist">Why We Exist</a>
+<a href="/our-story">Our Story</a>
+<a href="/farmers">Farmers</a>
+<a href="/producers">Producers</a>
+<a href="/contact">Contact</a>
+<a href="/events">Events</a> <a href="/journal">Journal</a>
+</div>
+<div>
+<h4>Get in touch</h4>
+<a class="f-mail" href="mailto:keralaoriginscoffee@gmail.com">keralaoriginscoffee@gmail.com</a>
+<a href="https://wa.me/919847599828">+91 98475 99828</a>
+<a class="ig-link" href="https://www.instagram.com/keralaoriginscoffee/" rel="noopener" target="_blank"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" style="fill:none;stroke:currentColor;stroke-width:2"/><circle cx="12" cy="12" r="4.6" style="fill:none;stroke:currentColor;stroke-width:2"/><circle cx="17.6" cy="6.4" r="1.4" style="fill:currentColor;stroke:none"/></svg>Kerala Origins Coffee</a>
+</div>
+</div>
+<div class="fbot">
+<span>© 2026 Kerala Origins · Wayanad · Idukki · Palakkad · Kerala, India</span>
+</div>
+</div>
 </footer>
-<script src="/app.js?v=20261212b" defer></script>
-<script src="/events.js?v=20261212b" defer></script>
-<script src="/gatherings.js?v=20261212b" defer></script>
+<script>/* Kerala Origins shared behaviour */
+(function(){
+  var btn=document.querySelector('.menu-btn'),
+      menu=document.querySelector('.menu'),
+      x=document.querySelector('.menu-x');
+  if(btn&&menu){
+    btn.addEventListener('click',function(){menu.classList.add('open');});
+    if(x)x.addEventListener('click',function(){menu.classList.remove('open');});
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape')menu.classList.remove('open');
+    });
+  }
+
+  /* duplicate ticker content for a seamless -50% loop */
+  document.querySelectorAll('.ticker-track').forEach(function(t){
+    t.innerHTML=t.innerHTML+t.innerHTML;
+  });
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+    });
+  },{threshold:.16});
+  document.querySelectorAll('.fx').forEach(function(el,i){
+    el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);
+  });
+
+  /* slide images fade in once decoded — prevents blank boxes mid-scroll */
+  document.querySelectorAll('.slide img').forEach(function(img){
+    var show=function(){img.classList.add('ready');};
+    if(img.complete && img.naturalWidth) show();
+    else img.addEventListener('load',show,{once:true});
+    img.addEventListener('error',show,{once:true});
+  });
+
+  /* edition photo sliders */
+  document.querySelectorAll('.slider').forEach(function(sl){
+    var track=sl.querySelector('[data-track]'),
+        prev=sl.querySelector('.sl-prev'),
+        next=sl.querySelector('.sl-next');
+    if(!track)return;
+    var step=function(){var f=track.querySelector('.slide');return f?f.getBoundingClientRect().width+14:300;};
+    var sync=function(){
+      var max=track.scrollWidth-track.clientWidth-2;
+      if(prev)prev.style.opacity=track.scrollLeft<=2?'.35':'1';
+      if(next)next.style.opacity=track.scrollLeft>=max?'.35':'1';
+    };
+    track.addEventListener('scroll',sync,{passive:true});
+    addEventListener('resize',sync,{passive:true});
+    sync();
+    if(prev)prev.addEventListener('click',function(){track.scrollBy({left:-step(),behavior:'smooth'});});
+    if(next)next.addEventListener('click',function(){track.scrollBy({left:step(),behavior:'smooth'});});
+  });
+
+  /* coffee-cherry cursor, desktop pointer devices only */
+  if(matchMedia('(pointer:fine)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var c=document.createElement('div');
+    c.style.cssText='position:fixed;z-index:999;width:14px;height:14px;border-radius:50%;'+
+      'background:#D6472F;border:2px solid #191510;pointer-events:none;'+
+      'transform:translate(-50%,-50%);transition:transform .12s ease;left:-40px;top:-40px';
+    document.body.appendChild(c);
+    addEventListener('mousemove',function(e){c.style.left=e.clientX+'px';c.style.top=e.clientY+'px';},{passive:true});
+    addEventListener('mousedown',function(){c.style.transform='translate(-50%,-50%) scale(1.6)';});
+    addEventListener('mouseup',function(){c.style.transform='translate(-50%,-50%)';});
+  }
+})();
+</script>
+<script>/* Keep the existing menu and event dialog usable by keyboard and assistive tech. */
+(function(){
+  var entries=[
+    {dialog:document.querySelector('.menu'),opener:document.querySelector('.menu-btn')},
+    {dialog:document.querySelector('.sheet'),opener:document.querySelector('#dial')}
+  ].filter(function(entry){return entry.dialog&&entry.opener;});
+  function focusable(dialog){
+    return Array.prototype.slice.call(dialog.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex="0"]')).filter(function(el){return el.getClientRects().length>0;});
+  }
+  function sync(entry){
+    var open=entry.dialog.classList.contains('open');
+    entry.dialog.inert=!open;
+    entry.dialog.setAttribute('aria-hidden',String(!open));
+    entry.opener.setAttribute('aria-expanded',String(open));
+    if(open&&!entry.wasOpen){
+      var first=focusable(entry.dialog)[0];
+      if(first)first.focus();
+    }
+    if(!open&&entry.wasOpen&&entry.dialog.contains(document.activeElement))entry.opener.focus();
+    entry.wasOpen=open;
+    document.documentElement.classList.toggle('ko-dialog-open',entries.some(function(item){return item.dialog.classList.contains('open');}));
+  }
+  entries.forEach(function(entry){
+    sync(entry);
+    new MutationObserver(function(){sync(entry);}).observe(entry.dialog,{attributes:true,attributeFilter:['class']});
+  });
+  document.addEventListener('keydown',function(event){
+    if(event.key!=='Tab')return;
+    var entry=entries.filter(function(item){return item.dialog.classList.contains('open');}).pop();
+    if(!entry)return;
+    var items=focusable(entry.dialog),first=items[0],last=items[items.length-1];
+    if(!first){event.preventDefault();return;}
+    if(event.shiftKey&&(document.activeElement===first||!entry.dialog.contains(document.activeElement))){event.preventDefault();last.focus();}
+    else if(!event.shiftKey&&(document.activeElement===last||!entry.dialog.contains(document.activeElement))){event.preventDefault();first.focus();}
+  });
+})();
+</script>
 </body>
 </html>
