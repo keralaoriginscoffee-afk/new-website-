@@ -34,16 +34,13 @@
 
 
 
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;500&amp;family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Manrope:wght@400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&amp;display=swap" rel="stylesheet"/>
 <style>/* KERALA ORIGINS — Kaapi Kada Almanac shared system */
 html,body{overflow-x:clip;max-width:100%}
 :root{
   --green:#0B4F3A; --green-deep:#083A2A;
   --paper:#F4E8CF; --paper-warm:#EEDFC0;
   --ink:#191510;
-  --turmeric:#F2B827; --cherry:#D6472F;
+  --turmeric:#F2B827; --cherry:#B63824;
   --monsoon:#2D6275; --earth:#70432F;
   --head:"Bricolage Grotesque",system-ui,sans-serif;
   --body:"Manrope",system-ui,sans-serif;
@@ -136,7 +133,7 @@ html,body{overflow-x:clip;max-width:100%}
 }
 .page-hero .malline{font-family:var(--mal);font-size:clamp(1.05rem,2.4vw,1.5rem);margin-top:14px}
 
-.fx{opacity:0;transform:translateY(38px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .fx.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
 
@@ -419,7 +416,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 .pd-card:target{outline:3px solid var(--turmeric);outline-offset:4px}
 .pd-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:20px;color:var(--green)}
 .pd-card-top>span:first-child{font:700 10px/1.6 var(--body);letter-spacing:.09em;text-transform:uppercase;max-width:24ch}
-.pd-number{font:500 13px/1.4 var(--body);opacity:.65;flex:none}
+.pd-number{font:500 13px/1.4 var(--body);opacity:.88;flex:none}
 .pd-card h3{font:700 clamp(1.4rem,2.3vw,1.8rem)/1.13 var(--head);letter-spacing:-.03em;overflow-wrap:anywhere}
 .pd-card h3 a{color:var(--ink);text-decoration:none}
 .pd-card h3 a:hover{text-decoration:underline;text-underline-offset:5px}
@@ -499,7 +496,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#woodlands-estate",
             "name": "Woodlands Estate",
             "description": "Woodlands used ginger and citrus when fermenting a batch of Robusta from Wayanad.",
-            "url": "https://www.keralaoriginscoffee.com/producers#woodlands-estate"
+            "url": "https://www.keralaoriginscoffee.com/profiles/woodlands-estate",
+            "location": {
+              "@type": "Place",
+              "name": "Wayanad, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -510,7 +519,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#pampadumpara-estate",
             "name": "Pampadumpara Estate",
             "description": "This washed SLN 9 Arabica grew at about 1,100 metres in Idukki.",
-            "url": "https://www.keralaoriginscoffee.com/producers#pampadumpara-estate"
+            "url": "https://www.keralaoriginscoffee.com/profiles/pampadumpara-estate",
+            "location": {
+              "@type": "Place",
+              "name": "Idukki, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -521,7 +542,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#vernacular",
             "name": "Vernacular",
             "description": "The team fermented this Robusta without oxygen for 128 hours.",
-            "url": "https://www.keralaoriginscoffee.com/producers#vernacular"
+            "url": "https://www.keralaoriginscoffee.com/profiles/vernacular",
+            "location": {
+              "@type": "Place",
+              "name": "Wayanad, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -532,12 +565,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#koffykraft",
             "name": "KoffyKraft",
             "description": "KoffyKraft is a small-batch roaster in Karavaloor. It roasted Arabica from Thumpassery Estate.",
-            "url": "https://www.keralaoriginscoffee.com/producers#koffykraft",
+            "url": "https://www.keralaoriginscoffee.com/profiles/koffykraft",
             "location": {
               "@type": "Place",
-              "name": "Karavaloor, Kerala"
-            },
-            "sameAs": "https://www.koffykraft.coffee/"
+              "name": "Karavaloor, Kollam, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -548,10 +588,18 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#windermere-estate",
             "name": "Windermere Estate",
             "description": "Near Munnar, Windermere grows Arabica among cardamom plants. The cherries for this batch dried whole.",
-            "url": "https://www.keralaoriginscoffee.com/producers#windermere-estate",
+            "url": "https://www.keralaoriginscoffee.com/profiles/windermere-estate",
             "location": {
               "@type": "Place",
-              "name": "Munnar, Kerala"
+              "name": "Pothamedu, Munnar, Idukki, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
             }
           }
         },
@@ -563,10 +611,18 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#rose-garden",
             "name": "Rose Garden",
             "description": "In Meppadi, the growers prepared two Robusta lots. They washed one and used the honey process for the other.",
-            "url": "https://www.keralaoriginscoffee.com/producers#rose-garden",
+            "url": "https://www.keralaoriginscoffee.com/profiles/rose-garden",
             "location": {
               "@type": "Place",
-              "name": "Meppadi, Wayanad"
+              "name": "Meppadi, Wayanad, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
             }
           }
         },
@@ -578,7 +634,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#on-ground",
             "name": "On Ground Farm",
             "description": "The farm prepared two batches of S274 Robusta. One fermented for 48 hours before drying.",
-            "url": "https://www.keralaoriginscoffee.com/producers#on-ground"
+            "url": "https://www.keralaoriginscoffee.com/profiles/on-ground",
+            "location": {
+              "@type": "Place",
+              "name": "Wayanad, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -589,7 +657,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#silent-valley-coffee",
             "name": "Silent Valley Estate",
             "description": "Both coffees fermented for 72 hours. The Arabica was submerged in water, while the Robusta fermented without oxygen.",
-            "url": "https://www.keralaoriginscoffee.com/producers#silent-valley-coffee"
+            "url": "https://www.keralaoriginscoffee.com/profiles/silent-valley-coffee",
+            "location": {
+              "@type": "Place",
+              "name": "Palakkad, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -600,10 +680,18 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#terra-vagamon-conservancy",
             "name": "Terra Vagamon Conservancy",
             "description": "Arabica, Robusta and Excelsa grow under forest cover in Vagamon. The Excelsa fermented in a cave for five days.",
-            "url": "https://www.keralaoriginscoffee.com/producers#terra-vagamon-conservancy",
+            "url": "https://www.keralaoriginscoffee.com/profiles/terra-vagamon-conservancy",
             "location": {
               "@type": "Place",
-              "name": "Vagamon, Kerala"
+              "name": "Vagamon, Idukki, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
             }
           }
         },
@@ -615,7 +703,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#poabs-seethargundu",
             "name": "Poabs Seethargundu",
             "description": "This Nelliyampathy estate grows coffee alongside tea, pepper and cardamom. Its coffees include Arabica and Robusta.",
-            "url": "https://www.keralaoriginscoffee.com/producers#poabs-seethargundu"
+            "url": "https://www.keralaoriginscoffee.com/profiles/poabs-seethargundu",
+            "location": {
+              "@type": "Place",
+              "name": "Nelliyampathy, Palakkad, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -626,7 +726,19 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#kuruvinakunnel-estate",
             "name": "Kuruvinakunnel Estate",
             "description": "The estate’s washed Arabica combines two selections, SLN 5B and SLN 9.",
-            "url": "https://www.keralaoriginscoffee.com/producers#kuruvinakunnel-estate"
+            "url": "https://www.keralaoriginscoffee.com/profiles/kuruvinakunnel-estate",
+            "location": {
+              "@type": "Place",
+              "name": "Idukki, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
+            }
           }
         },
         {
@@ -637,10 +749,18 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#krishnagiri-estate",
             "name": "Krishnagiri Estate",
             "description": "The family grows Robusta in Wayanad. Its coffee featured at our first Kozhikode tasting.",
-            "url": "https://www.keralaoriginscoffee.com/producers#krishnagiri-estate",
+            "url": "https://www.keralaoriginscoffee.com/profiles/krishnagiri-estate",
             "location": {
               "@type": "Place",
-              "name": "Wayanad, Kerala"
+              "name": "Wayanad, Kerala",
+              "containedInPlace": {
+                "@type": "State",
+                "name": "Kerala",
+                "containedInPlace": {
+                  "@type": "Country",
+                  "name": "India"
+                }
+              }
             }
           }
         },
@@ -652,7 +772,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
             "@id": "https://www.keralaoriginscoffee.com/producers#puliyarmala-estate",
             "name": "Puliyarmala Estate",
             "description": "Puliyarmala was one of the six farms at the July tasting at Sukoru in Kozhikode.",
-            "url": "https://www.keralaoriginscoffee.com/producers#puliyarmala-estate"
+            "url": "https://www.keralaoriginscoffee.com/profiles/puliyarmala-estate"
           }
         }
       ]
@@ -678,6 +798,14 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 }</script><link rel="stylesheet" href="/assets/blog/navigation.css">
 <style>
 .buy p a,.pd-description a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+</style>
+<link rel="preload" as="font" href="/assets/buying-guide/bricolage-bold.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/origins/field.css">
+<style>
+@media(prefers-reduced-motion:no-preference){
+ .fx.in:not(.hero-copy,.hero-stamps,form){animation:ko-enter .42s ease-out both}
+ @keyframes ko-enter{from{transform:translateY(10px)}to{transform:translateY(0)}}
+}
 </style>
 </head>
 <body>
@@ -726,7 +854,12 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 <div class="wrap">
 <div class="pd-intro">
 <div><p class="kicker">Our producer community</p><h2 id="directory-title">Farms, by name.</h2></div>
-<p>Choose a city to see who took part. The coffees listed here are from those gatherings. Ask us about current availability.</p>
+<p>Find a farm or collaborator by name, growing region or coffee. Open a profile for the story behind a past tasting lot and the people who prepared it.</p>
+</div>
+<div class="ko-search" hidden role="search" aria-label="Find a producer">
+<label>Search profiles<input id="ko-find" type="search" placeholder="Name, place or process" aria-controls="producer-grid"></label>
+<label>Coffee<select id="ko-species" aria-controls="producer-grid"><option value="">All coffees</option><option value="E">Excelsa</option><option value="R">Robusta / Canephora</option><option value="A">Arabica</option></select></label>
+<button type="button" id="ko-reset">Clear filters</button>
 </div>
 <div class="pd-toolbar">
 <div aria-label="Filter producers by edition" class="pd-filters" hidden="" role="group">
@@ -737,98 +870,118 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 <p aria-atomic="true" aria-live="polite" class="pd-count" id="producer-count" role="status">13 collaborators across both editions</p>
 </div>
 <div class="pd-grid" id="producer-grid">
-<article aria-labelledby="woodlands-estate-title" class="pd-card" data-producer-editions="kochi" id="woodlands-estate">
+<article aria-labelledby="woodlands-estate-title" class="pd-card" data-species="R" data-region="Wayanad" data-producer-editions="kochi" id="woodlands-estate">
 <div class="pd-card-top"><span>Estate</span><span aria-hidden="true" class="pd-number">01</span></div>
-<h3 id="woodlands-estate-title"><a href="#woodlands-estate">Woodlands Estate</a></h3>
+<h3 id="woodlands-estate-title"><a href="/profiles/woodlands-estate">Woodlands Estate</a></h3>
+<p class="pd-place">Wayanad</p>
 <p class="pd-description">Woodlands used ginger and citrus when fermenting a batch of Robusta from Wayanad.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Co-ferments</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a></div></div>
+<a class="ko-profile-link" href="/profiles/woodlands-estate" aria-label="View profile for Woodlands Estate">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="pampadumpara-estate-title" class="pd-card" data-producer-editions="kochi" id="pampadumpara-estate">
+<article aria-labelledby="pampadumpara-estate-title" class="pd-card" data-species="A" data-region="Idukki" data-producer-editions="kochi" id="pampadumpara-estate">
 <div class="pd-card-top"><span>Estate</span><span aria-hidden="true" class="pd-number">02</span></div>
-<h3 id="pampadumpara-estate-title"><a href="#pampadumpara-estate">Pampadumpara Estate</a></h3>
+<h3 id="pampadumpara-estate-title"><a href="/profiles/pampadumpara-estate">Pampadumpara Estate</a></h3>
+<p class="pd-place">Idukki</p>
 <p class="pd-description">This washed SLN 9 Arabica grew at about 1,100 metres in Idukki.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Arabica</li><li>Washed</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a></div></div>
+<a class="ko-profile-link" href="/profiles/pampadumpara-estate" aria-label="View profile for Pampadumpara Estate">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="vernacular-title" class="pd-card" data-producer-editions="kochi" id="vernacular">
+<article aria-labelledby="vernacular-title" class="pd-card" data-species="R" data-region="Wayanad" data-producer-editions="kochi" id="vernacular">
 <div class="pd-card-top"><span>Coffee collaborator</span><span aria-hidden="true" class="pd-number">03</span></div>
-<h3 id="vernacular-title"><a href="#vernacular">Vernacular</a></h3>
+<h3 id="vernacular-title"><a href="/profiles/vernacular">Vernacular</a></h3>
+<p class="pd-place">Wayanad</p>
 <p class="pd-description">The team fermented this Robusta without oxygen for 128 hours.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Robusta</li><li>Anaerobic</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a></div></div>
+<a class="ko-profile-link" href="/profiles/vernacular" aria-label="View profile for Vernacular">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="koffykraft-title" class="pd-card" data-producer-editions="kochi" id="koffykraft">
+<article aria-labelledby="koffykraft-title" class="pd-card" data-species="A" data-region="Karavaloor, Kollam" data-producer-editions="kochi" id="koffykraft">
 <div class="pd-card-top"><span>Roaster &amp; coffee collaborator</span><span aria-hidden="true" class="pd-number">04</span></div>
-<h3 id="koffykraft-title"><a href="#koffykraft">KoffyKraft</a></h3>
+<h3 id="koffykraft-title"><a href="/profiles/koffykraft">KoffyKraft</a></h3>
 <p class="pd-place">Karavaloor, Kerala</p>
 <p class="pd-description">KoffyKraft is a small-batch roaster in Karavaloor. It roasted Arabica from Thumpassery Estate.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Small-batch roasting</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a></div></div>
+<a class="ko-profile-link" href="/profiles/koffykraft" aria-label="View profile for KoffyKraft">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="windermere-estate-title" class="pd-card" data-producer-editions="kochi kozhikode" id="windermere-estate">
+<article aria-labelledby="windermere-estate-title" class="pd-card" data-species="A" data-region="Pothamedu, Munnar · Idukki" data-producer-editions="kochi kozhikode" id="windermere-estate">
 <div class="pd-card-top"><span>Estate</span><span aria-hidden="true" class="pd-number">05</span></div>
-<h3 id="windermere-estate-title"><a href="#windermere-estate">Windermere Estate</a></h3>
+<h3 id="windermere-estate-title"><a href="/profiles/windermere-estate">Windermere Estate</a></h3>
 <p class="pd-place">Munnar, Kerala</p>
 <p class="pd-description">Near Munnar, Windermere grows Arabica among cardamom plants. The cherries for this batch dried whole.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Arabica</li><li>Natural</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a><a href="/events#kozhikode-2026">Kozhikode · Edition 01</a></div></div>
+<a class="ko-profile-link" href="/profiles/windermere-estate" aria-label="View profile for Windermere Estate">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="rose-garden-title" class="pd-card" data-producer-editions="kochi" id="rose-garden">
+<article aria-labelledby="rose-garden-title" class="pd-card" data-species="R" data-region="Meppadi, Wayanad" data-producer-editions="kochi" id="rose-garden">
 <div class="pd-card-top"><span>Farming community</span><span aria-hidden="true" class="pd-number">06</span></div>
-<h3 id="rose-garden-title"><a href="#rose-garden">Rose Garden</a></h3>
+<h3 id="rose-garden-title"><a href="/profiles/rose-garden">Rose Garden</a></h3>
 <p class="pd-place">Meppadi, Wayanad</p>
 <p class="pd-description">In Meppadi, the growers prepared two Robusta lots. <a href="/coffee-processing-washed-natural-honey#wayanad-comparison">Compare the washed and honey processes</a> used for these two coffees.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Robusta</li><li>Washed</li><li>Honey</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a></div></div>
+<a class="ko-profile-link" href="/profiles/rose-garden" aria-label="View profile for Rose Garden">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="on-ground-title" class="pd-card" data-producer-editions="kochi kozhikode" id="on-ground">
+<article aria-labelledby="on-ground-title" class="pd-card" data-species="R" data-region="Wayanad" data-producer-editions="kochi kozhikode" id="on-ground">
 <div class="pd-card-top"><span>Coffee collaborator</span><span aria-hidden="true" class="pd-number">07</span></div>
-<h3 id="on-ground-title"><a href="#on-ground">On Ground Farm</a></h3>
+<h3 id="on-ground-title"><a href="/profiles/on-ground">On Ground Farm</a></h3>
+<p class="pd-place">Wayanad</p>
 <p class="pd-description">The farm prepared two batches of S274 Robusta. One fermented for 48 hours before drying.</p>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a><a href="/events#kozhikode-2026">Kozhikode · Edition 01</a></div></div>
+<a class="ko-profile-link" href="/profiles/on-ground" aria-label="View profile for On Ground Farm">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="silent-valley-coffee-title" class="pd-card" data-producer-editions="kochi kozhikode" id="silent-valley-coffee">
+<article aria-labelledby="silent-valley-coffee-title" class="pd-card" data-species="AR" data-region="Palakkad" data-producer-editions="kochi kozhikode" id="silent-valley-coffee">
 <div class="pd-card-top"><span>Coffee producer</span><span aria-hidden="true" class="pd-number">08</span></div>
-<h3 id="silent-valley-coffee-title"><a href="#silent-valley-coffee">Silent Valley Estate</a></h3>
+<h3 id="silent-valley-coffee-title"><a href="/profiles/silent-valley-coffee">Silent Valley Estate</a></h3>
+<p class="pd-place">Palakkad</p>
 <p class="pd-description">Both coffees fermented for 72 hours. The Arabica was submerged in water, while the Robusta fermented without oxygen.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Arabica</li><li>Robusta</li><li>Anoxic</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a><a href="/events#kozhikode-2026">Kozhikode · Edition 01</a></div></div>
+<a class="ko-profile-link" href="/profiles/silent-valley-coffee" aria-label="View profile for Silent Valley Estate">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="terra-vagamon-conservancy-title" class="pd-card" data-producer-editions="kochi kozhikode" id="terra-vagamon-conservancy">
+<article aria-labelledby="terra-vagamon-conservancy-title" class="pd-card" data-species="ARE" data-region="Vagamon, Idukki" data-producer-editions="kochi kozhikode" id="terra-vagamon-conservancy">
 <div class="pd-card-top"><span>Conservancy</span><span aria-hidden="true" class="pd-number">09</span></div>
-<h3 id="terra-vagamon-conservancy-title"><a href="#terra-vagamon-conservancy">Terra Vagamon Conservancy</a></h3>
+<h3 id="terra-vagamon-conservancy-title"><a href="/profiles/terra-vagamon-conservancy">Terra Vagamon Conservancy</a></h3>
 <p class="pd-place">Vagamon, Kerala</p>
 <p class="pd-description">Arabica, Robusta and Excelsa grow under forest cover in Vagamon. The Excelsa fermented in a cave for five days.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Arabica</li><li>Robusta</li><li>Excelsa</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a><a href="/events#kozhikode-2026">Kozhikode · Edition 01</a></div></div>
+<a class="ko-profile-link" href="/profiles/terra-vagamon-conservancy" aria-label="View profile for Terra Vagamon Conservancy">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="poabs-seethargundu-title" class="pd-card" data-producer-editions="kochi" id="poabs-seethargundu">
+<article aria-labelledby="poabs-seethargundu-title" class="pd-card" data-species="AR" data-region="Nelliyampathy, Palakkad" data-producer-editions="kochi" id="poabs-seethargundu">
 <div class="pd-card-top"><span>Estate</span><span aria-hidden="true" class="pd-number">10</span></div>
-<h3 id="poabs-seethargundu-title"><a href="#poabs-seethargundu">Poabs Seethargundu</a></h3>
+<h3 id="poabs-seethargundu-title"><a href="/profiles/poabs-seethargundu">Poabs Seethargundu</a></h3>
+<p class="pd-place">Nelliyampathy, Palakkad</p>
 <p class="pd-description">This Nelliyampathy estate grows coffee alongside tea, pepper and cardamom. Its coffees include Arabica and Robusta.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Arabica</li><li>Washed</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a></div></div>
+<a class="ko-profile-link" href="/profiles/poabs-seethargundu" aria-label="View profile for Poabs Seethargundu">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="kuruvinakunnel-estate-title" class="pd-card" data-producer-editions="kochi" id="kuruvinakunnel-estate">
+<article aria-labelledby="kuruvinakunnel-estate-title" class="pd-card" data-species="A" data-region="Idukki" data-producer-editions="kochi" id="kuruvinakunnel-estate">
 <div class="pd-card-top"><span>Farm collaborator</span><span aria-hidden="true" class="pd-number">11</span></div>
-<h3 id="kuruvinakunnel-estate-title"><a href="#kuruvinakunnel-estate">Kuruvinakunnel Estate</a></h3>
+<h3 id="kuruvinakunnel-estate-title"><a href="/profiles/kuruvinakunnel-estate">Kuruvinakunnel Estate</a></h3>
+<p class="pd-place">Idukki</p>
 <p class="pd-description">The estate’s washed Arabica combines two selections, SLN 5B and SLN 9.</p>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kochi-2026">Kochi · Edition 02</a></div></div>
+<a class="ko-profile-link" href="/profiles/kuruvinakunnel-estate" aria-label="View profile for Kuruvinakunnel Estate">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="krishnagiri-estate-title" class="pd-card" data-producer-editions="kozhikode" id="krishnagiri-estate">
+<article aria-labelledby="krishnagiri-estate-title" class="pd-card" data-species="R" data-region="Wayanad" data-producer-editions="kozhikode" id="krishnagiri-estate">
 <div class="pd-card-top"><span>Estate · Gayathri M S</span><span aria-hidden="true" class="pd-number">12</span></div>
-<h3 id="krishnagiri-estate-title"><a href="#krishnagiri-estate">Krishnagiri Estate</a></h3>
+<h3 id="krishnagiri-estate-title"><a href="/profiles/krishnagiri-estate">Krishnagiri Estate</a></h3>
 <p class="pd-place">Wayanad, Kerala</p>
 <p class="pd-description">The family grows Robusta in Wayanad. Its coffee featured at our first Kozhikode tasting.</p>
 <ul aria-label="Coffee and processing" class="pd-coffees"><li>Canephora / Robusta</li></ul>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kozhikode-2026">Kozhikode · Edition 01</a></div></div>
+<a class="ko-profile-link" href="/profiles/krishnagiri-estate" aria-label="View profile for Krishnagiri Estate">View profile <span aria-hidden="true">→</span></a>
 </article>
-<article aria-labelledby="puliyarmala-estate-title" class="pd-card" data-producer-editions="kozhikode" id="puliyarmala-estate">
+<article aria-labelledby="puliyarmala-estate-title" class="pd-card" data-species="" data-region="Kozhikode tasting" data-producer-editions="kozhikode" id="puliyarmala-estate">
 <div class="pd-card-top"><span>Estate</span><span aria-hidden="true" class="pd-number">13</span></div>
-<h3 id="puliyarmala-estate-title"><a href="#puliyarmala-estate">Puliyarmala Estate</a></h3>
+<h3 id="puliyarmala-estate-title"><a href="/profiles/puliyarmala-estate">Puliyarmala Estate</a></h3>
 <p class="pd-description">Puliyarmala was one of the six farms at the July tasting at Sukoru in Kozhikode.</p>
 <div class="pd-editions"><span>With Kerala Origins</span><div><a href="/events#kozhikode-2026">Kozhikode · Edition 01</a></div></div>
+<a class="ko-profile-link" href="/profiles/puliyarmala-estate" aria-label="View profile for Puliyarmala Estate">View profile <span aria-hidden="true">→</span></a>
 </article>
 </div>
 
@@ -854,7 +1007,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 <p class="kicker fx" style="color:var(--green)">The form</p>
 <h2 class="fx" style="margin-top:10px">Tell us about your farm.</h2>
 <p class="note fx">Start with your name, phone number and district. Give us permission to contact you below. The other details are optional.</p>
-<form action="https://formspree.io/f/xljenzdk" class="fx" id="prForm" method="POST">
+<form action="https://formspree.io/f/xljenzdk" id="prForm" method="POST">
 <!-- simple bot trap; real people never see or fill this -->
 <input aria-hidden="true" autocomplete="off" name="_gotcha" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" type="text"/>
 <input name="_subject" type="hidden" value="New producer submission — Kerala Origins"/>
@@ -1097,48 +1250,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   });
 })();
 </script>
-<script>
-/* Edition filters leave every producer available in the static HTML. */
-(function(){
-  var grid=document.getElementById('producer-grid');
-  if(!grid)return;
-  var cards=Array.from(grid.querySelectorAll('[data-producer-editions]'));
-  var controls=document.querySelector('.pd-filters');
-  var buttons=Array.from(controls.querySelectorAll('[data-edition-filter]'));
-  var count=document.getElementById('producer-count');
-  var labels={all:'across both editions',kochi:'for Kochi · Edition 02',kozhikode:'from Kozhikode · Edition 01'};
-  var districts={"krishnagiri-estate": "wayanad", "kuruvinakunnel-estate": "idukki", "on-ground": "wayanad", "pampadumpara-estate": "idukki", "poabs-seethargundu": "palakkad", "puliyarmala-estate": "", "rose-garden": "wayanad", "silent-valley-coffee": "palakkad", "terra-vagamon-conservancy": "idukki", "windermere-estate": "idukki", "woodlands-estate": "wayanad", "koffykraft": "kollam", "vernacular": "wayanad"};
-  var chosenDistrict=new URLSearchParams(location.search).get('district');
-  if(!Object.values(districts).includes(chosenDistrict)) chosenDistrict=null;
-  function filter(value){
-    if(value!=='district' && chosenDistrict){
-      chosenDistrict=null;
-      var url=new URL(location.href);url.searchParams.delete('district');history.replaceState(history.state,'',url);
-    }
-    var visible=0;
-    cards.forEach(function(card){
-      card.hidden=value==='district' ? districts[card.id]!==chosenDistrict : value!=='all'&&!card.dataset.producerEditions.split(' ').includes(value);
-      if(!card.hidden)visible++;
-    });
-    buttons.forEach(function(button){button.setAttribute('aria-pressed',String(button.dataset.editionFilter===value));});
-    count.textContent=value==='district' ? visible+(visible===1?' entry in ':' entries in ')+chosenDistrict[0].toUpperCase()+chosenDistrict.slice(1) : visible+' collaborators '+labels[value];
-  }
-  function revealLinkedProducer(){
-    var id;
-    try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}
-    var card=cards.find(function(item){return item.id===id;});
-    if(card&&card.hidden){
-      filter('all');
-      requestAnimationFrame(function(){card.scrollIntoView({block:'start'});});
-    }
-  }
-  buttons.forEach(function(button){button.addEventListener('click',function(){filter(button.dataset.editionFilter);});});
-  controls.hidden=false;
-  if(chosenDistrict)filter('district');
-  addEventListener('hashchange',revealLinkedProducer);
-  revealLinkedProducer();
-})();
-</script>
+<script defer src="/assets/origins/directory.js"></script>
 <script>/* Kerala Origins shared behaviour */
 (function(){
   var btn=document.querySelector('.menu-btn'),
@@ -1157,6 +1269,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
     t.innerHTML=t.innerHTML+t.innerHTML;
   });
 
+  if ('IntersectionObserver' in window) {
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
@@ -1165,6 +1278,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   document.querySelectorAll('.fx').forEach(function(el,i){
     el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);
   });
+  }
 
   /* slide images fade in once decoded — prevents blank boxes mid-scroll */
   document.querySelectorAll('.slide img').forEach(function(img){

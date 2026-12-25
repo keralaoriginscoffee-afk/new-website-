@@ -43,7 +43,7 @@ html,body{overflow-x:clip;max-width:100%}
   --green:#0B4F3A; --green-deep:#083A2A;
   --paper:#F4E8CF; --paper-warm:#EEDFC0;
   --ink:#191510;
-  --turmeric:#F2B827; --cherry:#D6472F;
+  --turmeric:#F2B827; --cherry:#B63824;
   --monsoon:#2D6275; --earth:#70432F;
   --head:"Bricolage Grotesque",system-ui,sans-serif;
   --body:"Manrope",system-ui,sans-serif;
@@ -136,7 +136,7 @@ html,body{overflow-x:clip;max-width:100%}
 }
 .page-hero .malline{font-family:var(--mal);font-size:clamp(1.05rem,2.4vw,1.5rem);margin-top:14px}
 
-.fx{opacity:0;transform:translateY(38px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .fx.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
 
@@ -554,6 +554,12 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
     }
   ]
 }</script><link rel="stylesheet" href="/assets/blog/navigation.css">
+<style>
+@media(prefers-reduced-motion:no-preference){
+ .fx.in:not(.hero-copy,.hero-stamps,form){animation:ko-enter .42s ease-out both}
+ @keyframes ko-enter{from{transform:translateY(10px)}to{transform:translateY(0)}}
+}
+</style>
 </head>
 <body>
 <a class="ko-main-skip" href="#main-content">Skip to content</a>
@@ -733,6 +739,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
     t.innerHTML=t.innerHTML+t.innerHTML;
   });
 
+  if ('IntersectionObserver' in window) {
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
@@ -741,6 +748,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   document.querySelectorAll('.fx').forEach(function(el,i){
     el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);
   });
+  }
 
   /* slide images fade in once decoded — prevents blank boxes mid-scroll */
   document.querySelectorAll('.slide img').forEach(function(img){

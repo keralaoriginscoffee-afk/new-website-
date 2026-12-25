@@ -43,7 +43,7 @@ html,body{overflow-x:clip;max-width:100%}
   --green:#0B4F3A; --green-deep:#083A2A;
   --paper:#F4E8CF; --paper-warm:#EEDFC0;
   --ink:#191510;
-  --turmeric:#F2B827; --cherry:#D6472F;
+  --turmeric:#F2B827; --cherry:#B63824;
   --monsoon:#2D6275; --earth:#70432F;
   --head:"Bricolage Grotesque",system-ui,sans-serif;
   --body:"Manrope",system-ui,sans-serif;
@@ -136,7 +136,7 @@ html,body{overflow-x:clip;max-width:100%}
 }
 .page-hero .malline{font-family:var(--mal);font-size:clamp(1.05rem,2.4vw,1.5rem);margin-top:14px}
 
-.fx{opacity:0;transform:translateY(38px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .fx.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
 
@@ -431,6 +431,12 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 .ko-history figcaption{margin-top:14px;font:600 .86rem/1.5 var(--body)}
 @media(max-width:720px){.ko-history header,.ko-history article{grid-template-columns:1fr;gap:19px}.ko-history article:last-child figure{order:0}.assoc{padding:53px 0}}
 </style>
+<style>
+@media(prefers-reduced-motion:no-preference){
+ .fx.in:not(.hero-copy,.hero-stamps,form){animation:ko-enter .42s ease-out both}
+ @keyframes ko-enter{from{transform:translateY(10px)}to{transform:translateY(0)}}
+}
+</style>
 </head>
 <body>
 <a class="ko-main-skip" href="#main-content">Skip to content</a>
@@ -475,14 +481,14 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 <header><h2 id="history-title">How Kerala Origins began.</h2><p>Our first tasting brought six farms to a coffee counter in Kozhikode. The people pouring, tasting and growing the coffee could ask each other questions there and then.</p></header>
 <article><figure><img src="/e01-14.webp" width="1500" height="1200" alt="Participants sharing a conversation beside cupping bowls on the coffee table." loading="lazy" decoding="async"/><figcaption>Sukoru Specialty Coffee · Kozhikode</figcaption></figure><div>
 <p class="ko-date"><time datetime="2026-07-11">11 July 2026</time> &nbsp; / &nbsp; Kozhikode</p>
-<h3>What grew on the farm?</h3><p>At Sukoru, people tried Arabica, Robusta and Excelsa. The coffees included lots from <a href="/producers#krishnagiri-estate">Krishnagiri in Wayanad</a> and <a href="/producers#windermere-estate">Windermere near Munnar</a>. A name on a bag became a place you could ask someone about.</p>
+<h3>What grew on the farm?</h3><p>At Sukoru, people tried Arabica, Robusta and Excelsa. The coffees included lots from <a href="/profiles/krishnagiri-estate">Krishnagiri in Wayanad</a> and <a href="/profiles/windermere-estate">Windermere near Munnar</a>. A name on a bag became a place you could ask someone about.</p>
 <a class="ko-history-link" href="/kozhikode-2026">See the first gathering →</a></div></article>
 <article><figure><img src="/assets/kochi-2026/photo-08-small.webp" width="720" height="1078" alt="A participant using a cupping spoon to explore coffees on the tasting table." loading="lazy" decoding="async" srcset="/assets/kochi-2026/photo-08-small.webp 720w, /assets/kochi-2026/photo-08.webp 1026w" sizes="(max-width: 700px) 92vw, 530px"/><figcaption>Cochin Club · Fort Kochi</figcaption></figure><div>
 <p class="ko-date"><time datetime="2026-10-10">10 October 2026</time> &nbsp; / &nbsp; Fort Kochi</p>
-<h3>What changed between two cups?</h3><p>Three months later, the growers at <a href="/producers#rose-garden">Rose Garden in Meppadi</a> brought two Wayanad Robustas to Cochin Club. They washed one batch and honey processed the other. Guests could taste both before deciding which they preferred.</p>
+<h3>What changed between two cups?</h3><p>Three months later, the growers at <a href="/profiles/rose-garden">Rose Garden in Meppadi</a> brought two Wayanad Robustas to Cochin Club. They washed one batch and honey processed the other. Guests could taste both before deciding which they preferred.</p>
 <a class="ko-history-link" href="/kochi-2026">Meet the Kochi participants →</a></div></article>
 </div></section>
-<section class="assoc"><div class="wrap"><p class="kicker" style="color:var(--turmeric)">Join the community</p>
+<section class="assoc"><div class="wrap"><p class="kicker" style="color:#ffe296">Join the community</p>
 <h2>Bring a coffee or a question.</h2><p style="max-width:50ch;margin:18px auto 0;font-family:var(--serif)">If you grow coffee in Kerala, <a href="/producers#submit">introduce your farm</a>. If you brew at home, <a href="/buy-kerala-specialty-coffee#finder">find a coffee to try</a> or <a href="/contact">ask about the next tasting</a>.</p></div></section>
 </main>
 <footer>
@@ -533,6 +539,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
     t.innerHTML=t.innerHTML+t.innerHTML;
   });
 
+  if ('IntersectionObserver' in window) {
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
@@ -541,6 +548,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   document.querySelectorAll('.fx').forEach(function(el,i){
     el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);
   });
+  }
 
   /* slide images fade in once decoded — prevents blank boxes mid-scroll */
   document.querySelectorAll('.slide img').forEach(function(img){

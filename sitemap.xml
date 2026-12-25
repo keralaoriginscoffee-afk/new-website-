@@ -162,6 +162,15 @@
     <image:image>
       <image:loc>https://www.keralaoriginscoffee.com/assets/journal/nelliyampathy-landscape.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/vagamon-forest.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/wayanad-coffee-vaduvanchal.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/idukki-munnar-hills.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/kerala-specialty-coffee-regions-producers</loc>
@@ -234,121 +243,322 @@
   <url>
     <loc>https://www.keralaoriginscoffee.com/robusta-coffee-pollination-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-pollination.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-pollination-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-pollination.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-pollination-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/wayanad-coffee-soil-fertility</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-soil.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-soil-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-soil.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-soil-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-plant-nursery-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-nursery.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-nursery-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-nursery.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-nursery-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-plant-pruning-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/pruning.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/pruning-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/pruning.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/pruning-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-berry-borer-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/berry-borer.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/berry-borer-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/berry-borer.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/berry-borer-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-shade-trees-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/journal/wayanad-kalpetta.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/shade-trees-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/journal/wayanad-kalpetta.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/shade-trees-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/wayanad-coffee-birds-biodiversity</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/hornbills.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/hornbills-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/hornbills.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/hornbills-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-wildlife-wayanad-farms</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/wildlife.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/wildlife-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/wildlife.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/wildlife-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-pulp-wastewater-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/pulping.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/pulping-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/pulping.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/pulping-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/organic-coffee-certification-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/organic.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/organic-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/organic.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/organic-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-curing-works-wayanad</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/curing.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/curing-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/curing.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/curing-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/indian-green-coffee-grades-explained</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-grades.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-grades-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-grades.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-grades-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-drying-moisture-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/drying.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/drying-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/drying.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/drying-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-research-station-chundale-wayanad</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/chundale.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/chundale-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/chundale.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/chundale-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/wayanad-carbon-neutral-coffee-park</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/wayanad-coffee-park.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/wayanad-coffee-park-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/wayanad-coffee-park.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/wayanad-coffee-park-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/peermade-coffee-plantation-history</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/peermade.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/peermade-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/peermade.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/peermade-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/kerala-coffee-farmer-producer-organisations</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/producer-groups.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/producer-groups-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/producer-groups.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/producer-groups-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-grower-schemes-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/grower-support.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/grower-support-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/grower-support.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/grower-support-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/eudr-kerala-coffee-traceability</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/traceability.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/traceability-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/traceability.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/traceability-detail.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.keralaoriginscoffee.com/coffee-leaf-rust-kerala</loc>
     <lastmod>2026-12-25</lastmod>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-rust.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-rust-detail.webp</image:loc></image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-rust.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/blog/coffee-rust-detail.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/woodlands-estate</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-17.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/pampadumpara-estate</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-12.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/vernacular</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-06.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/koffykraft</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-03.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/windermere-estate</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/e01-8.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/rose-garden</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-09.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/on-ground</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/e01-7.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/silent-valley-coffee</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/e01-3.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/terra-vagamon-conservancy</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/vagamon-coffee-flowers.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/poabs-seethargundu</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-19.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/kuruvinakunnel-estate</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-10.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/krishnagiri-estate</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/e01-11.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/profiles/puliyarmala-estate</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/e01-9.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/kerala-excelsa-coffee</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/vagamon-forest.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/terra-vagamon-canopy.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/wayanad-robusta-canephora</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/wayanad-coffee-vaduvanchal.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-16.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.keralaoriginscoffee.com/idukki-arabica-coffee</loc>
+    <lastmod>2026-12-25</lastmod>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/origins/idukki-munnar-hills.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.keralaoriginscoffee.com/assets/kochi-2026/photo-07.webp</image:loc>
+    </image:image>
   </url>
 </urlset>

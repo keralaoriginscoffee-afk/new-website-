@@ -43,7 +43,7 @@ html,body{overflow-x:clip;max-width:100%}
   --green:#0B4F3A; --green-deep:#083A2A;
   --paper:#F4E8CF; --paper-warm:#EEDFC0;
   --ink:#191510;
-  --turmeric:#F2B827; --cherry:#D6472F;
+  --turmeric:#F2B827; --cherry:#B63824;
   --monsoon:#2D6275; --earth:#70432F;
   --head:"Bricolage Grotesque",system-ui,sans-serif;
   --body:"Manrope",system-ui,sans-serif;
@@ -136,7 +136,7 @@ html,body{overflow-x:clip;max-width:100%}
 }
 .page-hero .malline{font-family:var(--mal);font-size:clamp(1.05rem,2.4vw,1.5rem);margin-top:14px}
 
-.fx{opacity:0;transform:translateY(38px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .fx.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
 
@@ -410,6 +410,12 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 <style>
 .act a.ko-text-path{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 </style>
+<style>
+@media(prefers-reduced-motion:no-preference){
+ .fx.in:not(.hero-copy,.hero-stamps,form){animation:ko-enter .42s ease-out both}
+ @keyframes ko-enter{from{transform:translateY(10px)}to{transform:translateY(0)}}
+}
+</style>
 </head>
 <body>
 <a class="ko-main-skip" href="#main-content">Skip to content</a>
@@ -464,7 +470,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
 <section class="act a2">
 <div class="wrap fx">
 <h2>Two coffees from one farm.</h2>
-<p>At our Kochi tasting, the growers at <a class="ko-text-path" href="/producers#rose-garden">Rose Garden in Meppadi</a> shared two batches of Robusta. They <a class="ko-text-path" href="/coffee-processing-washed-natural-honey#tasting">washed one and used the honey process for the other</a>. Guests could taste both and ask what the growers did differently.</p>
+<p>At our Kochi tasting, the growers at <a class="ko-text-path" href="/profiles/rose-garden">Rose Garden in Meppadi</a> shared two batches of Robusta. They <a class="ko-text-path" href="/coffee-processing-washed-natural-honey#tasting">washed one and used the honey process for the other</a>. Guests could taste both and ask what the growers did differently.</p>
 <p class="malline" lang="ml">സ്വന്തം കാപ്പിയെക്കുറിച്ച് സ്വയം പറയുന്നു</p>
 </div>
 </section>
@@ -535,6 +541,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
     t.innerHTML=t.innerHTML+t.innerHTML;
   });
 
+  if ('IntersectionObserver' in window) {
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
@@ -543,6 +550,7 @@ footer .fgrid a.ig-link svg{width:16px;height:16px;flex:none;display:block}
   document.querySelectorAll('.fx').forEach(function(el,i){
     el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);
   });
+  }
 
   /* slide images fade in once decoded — prevents blank boxes mid-scroll */
   document.querySelectorAll('.slide img').forEach(function(img){

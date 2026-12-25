@@ -45,7 +45,7 @@
   --paper-warm:#EEDFC0;
   --ink:#191510;
   --turmeric:#F2B827;
-  --cherry:#D6472F;
+  --cherry:#B63824;
   --monsoon:#2D6275;
   --muted:#5E5A50;
 
@@ -93,7 +93,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--turmeric);outline-o
    always in the DOM at full opacity for non-JS/reduced-motion users; JS
    only adds a class once an element scrolls into view. Nothing on this
    page can end up permanently invisible. ---------- */
-.fx{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .fx.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
 
@@ -412,18 +412,6 @@ body.home .hero-stamps{position:absolute;left:28px;bottom:clamp(20px,4vh,42px);z
 html.locked,html.locked body{overflow:hidden}
 
 /* ---------- loading screen ---------- */
-.loader{
-  position:fixed;inset:0;z-index:200;background:var(--turmeric);
-  display:flex;align-items:center;justify-content:center;
-  transition:opacity .18s ease,visibility .18s;
-}
-.loader.done{opacity:0;visibility:hidden;pointer-events:none}
-.l-line{
-  font-family:var(--head);font-weight:700;letter-spacing:-.03em;
-  font-size:clamp(1.7rem,5.6vw,3.5rem);color:var(--ink);text-align:center;padding:0 24px;
-}
-#loadWord{color:var(--cherry)}
-
 /* ---------- flavour spinner ---------- */
 .taste{background:var(--turmeric);border-top:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);padding:52px 0;text-align:center}
 .spin-btn{
@@ -548,7 +536,7 @@ html,body{overflow-x:clip;max-width:100%}
   --green:#0B4F3A; --green-deep:#083A2A;
   --paper:#F4E8CF; --paper-warm:#EEDFC0;
   --ink:#191510;
-  --turmeric:#F2B827; --cherry:#D6472F;
+  --turmeric:#F2B827; --cherry:#B63824;
   --monsoon:#2D6275; --earth:#70432F;
   --head:"Bricolage Grotesque",system-ui,sans-serif;
   --body:"Manrope",system-ui,sans-serif;
@@ -641,7 +629,7 @@ html,body{overflow-x:clip;max-width:100%}
 }
 .page-hero .malline{font-family:var(--mal);font-size:clamp(1.05rem,2.4vw,1.5rem);margin-top:14px}
 
-.fx{opacity:0;transform:translateY(38px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.fx{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .fx.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}}
 
@@ -893,27 +881,29 @@ footer img{height:40px;margin-bottom:24px}
 #film-play:hover,#film-play:focus-visible{background:var(--paper);color:var(--green)}
 @media(max-width:560px){.ko-strip img{aspect-ratio:4/5}}
 </style>
+<style>
+@media(prefers-reduced-motion:no-preference){
+ .fx.in:not(.hero-copy,.hero-stamps,form){animation:ko-enter .42s ease-out both}
+ @keyframes ko-enter{from{transform:translateY(10px)}to{transform:translateY(0)}}
+}
+</style>
+<style>
+.ko-meet{display:inline-flex;align-items:center;gap:18px;min-height:46px;padding:10px 18px;margin-top:clamp(15px,2.2vh,25px);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--turmeric);font:700 15px/1.3 var(--body);background:var(--green);color:var(--paper);text-decoration:none}
+.ko-meet:hover{background:var(--green-deep)}
+.ko-meet:focus-visible{outline:3px solid var(--ink);outline-offset:6px}
+.ko-meet span{font-size:20px;line-height:1}
+.fog.lit{opacity:.28}
+@media(max-width:820px){.fog-2,.fog-3{display:none}}
+@media(prefers-reduced-motion:reduce){.fog{display:none}}
+.spin-hint{opacity:.88}.spin-word{color:#802712}
+.dial .core b,.dial .core span{color:#fffae9}.dial text{fill:#fffae9}
+@media(min-width:821px) and (max-height:740px){
+ body.home .hero{min-height:max(640px,calc(100svh - 72px))}
+ .hero h1{font-size:clamp(3.2rem,min(6.6vw,10vh),5rem)}
+}
+</style>
 </head>
 <body class="home">
-<div aria-hidden="true" class="loader" id="loader">
-<p class="l-line">Kerala tastes like <span id="loadWord">jackfruit</span></p>
-</div>
-<script>
-(function(){
-  var LW=['jackfruit','honey','kaapi','cocoa nib','pepper','cardamom','jaggery'];
-  var el=document.getElementById('loadWord'),ld=document.getElementById('loader'),i=0;
-  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(rm){ld.classList.add('done');return;}
-  function dismiss(){clearInterval(t);ld.classList.add('done');}
-  ld.addEventListener('click',dismiss,{once:true});
-  document.addEventListener('keydown',dismiss,{once:true});
-  var t=setInterval(function(){
-    i++;
-    if(i>=LW.length){clearInterval(t);ld.classList.add('done');return;}
-    el.textContent=LW[i];
-  },215);
-})();
-</script>
 <a class="ko-main-skip" href="#main-content">Skip to content</a>
 <nav class="nav">
 <div class="wrap">
@@ -946,13 +936,14 @@ footer img{height:40px;margin-bottom:24px}
 <main id="main-content" tabindex="-1">
 <header class="hero" id="top">
 <div class="wrap">
-<div class="hero-copy fx">
+<div class="hero-copy">
 <h1>Kerala coffee, told from where it begins.</h1>
 <p class="support">Come taste Kerala coffee with the people who grow it.</p>
 <p class="mal" lang="ml">കേരളത്തിന്റെ കാപ്പിക്കഥകൾ</p>
+<a class="ko-meet" href="/producers#producer-directory">Meet the growers <span aria-hidden="true">→</span></a>
 </div>
 </div>
-<div aria-hidden="true" class="hero-stamps fx">
+<div aria-hidden="true" class="hero-stamps">
 <span class="stamp-box s-turmeric" style="--rot:-3deg"><b>Kerala</b>Coffee</span>
 <span class="stamp-box" style="--rot:2deg"><b>2026</b>Tastings</span>
 <span class="stamp-box s-cherry" style="--rot:-1.5deg"><b>Kaapi</b><span class="m" lang="ml">കാപ്പി</span></span>
@@ -991,7 +982,8 @@ footer img{height:40px;margin-bottom:24px}
 <div class="fx">
 <p class="first">A café menu might tell you the coffee comes from Wayanad. We’d like it to tell you which farm in Wayanad, too.</p>
 <p>At our <a href="/events">Kerala coffee tastings</a>, we try coffees side by side. If one catches your attention, you can <a href="/producers">look up the farm</a> and see how the growers prepared it.</p>
-<p>In Meppadi, <a href="/producers#rose-garden">Rose Garden</a> prepared two batches of Robusta. The growers washed one and left some of the fruit on the other as it dried. <a href="/coffee-processing-washed-natural-honey#tasting">Try the two-cup tasting at home.</a></p>
+<p>In Meppadi, <a href="/profiles/rose-garden">Rose Garden</a> prepared two batches of Robusta. The growers washed one and left some of the fruit on the other as it dried. <a href="/coffee-processing-washed-natural-honey#tasting">Try the two-cup tasting at home.</a></p>
+<p>Read the stories behind <a href="/wayanad-robusta-canephora">Wayanad Robusta coffee</a>, <a href="/idukki-arabica-coffee">Idukki Arabica coffee</a> and <a href="/kerala-excelsa-coffee">Kerala Excelsa coffee</a>.</p>
 </div>
 </div>
 </section>
@@ -1111,7 +1103,7 @@ footer img{height:40px;margin-bottom:24px}
 </div>
 </div>
 </footer>
-<button aria-haspopup="dialog" aria-label="Open the photo albums" class="dial" id="dial">
+<button aria-haspopup="dialog" title="Open the photo albums" class="dial" id="dial">
 <svg class="scallop" viewBox="0 0 132 132" aria-hidden="true">
     <path d="M124.0 66.0 Q141.1 86.1 116.2 95.0 Q121.0 121.0 95.0 116.2 Q86.1 141.1 66.0 124.0 Q45.9 141.1 37.0 116.2 Q11.0 121.0 15.8 95.0 Q-9.1 86.1 8.0 66.0 Q-9.1 45.9 15.8 37.0 Q11.0 11.0 37.0 15.8 Q45.9 -9.1 66.0 8.0 Q86.1 -9.1 95.0 15.8 Q121.0 11.0 116.2 37.0 Q141.1 45.9 124.0 66.0 Z" fill="#D6472F" stroke="#191510" stroke-width="2.5" stroke-linejoin="round"/>
     <defs><path id="ring" d="M66,66 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
@@ -1196,6 +1188,7 @@ if(dial&&sheet){
 if(dialClose&&dial){
   dialClose.addEventListener('click',function(){
     dial.classList.add('hidden');dialClose.classList.add('hidden');
+    dial.inert=true;dialClose.inert=true;
   });
 }
 document.addEventListener('keydown',function(e){
@@ -1220,6 +1213,7 @@ document.addEventListener('keydown',function(e){
     t.innerHTML=t.innerHTML+t.innerHTML;
   });
 
+  if ('IntersectionObserver' in window) {
   var io=new IntersectionObserver(function(es){
     es.forEach(function(e){
       if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
@@ -1228,6 +1222,7 @@ document.addEventListener('keydown',function(e){
   document.querySelectorAll('.fx').forEach(function(el,i){
     el.style.transitionDelay=(i%4)*90+'ms';io.observe(el);
   });
+  }
 
   /* slide images fade in once decoded — prevents blank boxes mid-scroll */
   document.querySelectorAll('.slide img').forEach(function(img){

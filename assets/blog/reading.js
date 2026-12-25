@@ -6,8 +6,35 @@
   if (grid) {
     const cards = many('article',grid), query = one('#ko-query'), clear = one('#ko-clear');
     const more = one('.ko-more'), button = one('button',more), count = one('#ko-results');
-    const clean = s => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g,' ').trim();
-    const index = cards.map(c => clean([c.dataset.search||'',one('h3',c).textContent,
+    const clean = s => s.toLowerCase().normalize('NFC').replace(/[\u200c\u200d]/g,'').replace(/[^\p{L}\p{M}\p{N}]+/gu,' ').trim();
+    const keywords = {
+    "kerala-excelsa-coffee": "എക്സൽസ എക്സെൽസ എക്സൽസാ വാഗമൺ ഇടുക്കി കാട്",
+    "wayanad-robusta-canephora": "വയനാട് റോബസ്റ്റ റോബസ്റ്റാ കനേഫോറ മേപ്പാടി രുചി",
+    "idukki-arabica-coffee": "ഇടുക്കി അറബിക്ക മൂന്നാർ തോട്ടം",
+    "kerala-coffee-harvest-season": "വിളവെടുപ്പ് വിളവ് കാലം സീസൺ അറബിക്ക റോബസ്റ്റ",
+    "coffee-processing-washed-natural-honey": "സംസ്കരണം സംസ്‌കരണം ഉണക്കൽ ഹണി വാഷ്ഡ് നാച്വറൽ",
+    "robusta-coffee-pollination-kerala": "പരാഗണം പൂക്കൾ തേനീച്ച റോബസ്റ്റ പൂവ്",
+    "wayanad-coffee-birds-biodiversity": "വയനാട് പക്ഷികൾ പക്ഷി ജൈവവൈവിധ്യം",
+    "peermade-coffee-plantation-history": "പീരുമേട് ഇടുക്കി ചരിത്രം തേയില തോട്ടം",
+    "indian-green-coffee-grades-explained": "ഗ്രേഡ് തരംതിരിക്കൽ പച്ചക്കാപ്പി പീബെറി",
+    "coffee-research-station-chundale-wayanad": "ചുണ്ടേൽ വയനാട് ഗവേഷണം കർഷകർ",
+    "coffee-drying-moisture-kerala": "ഉണക്കൽ ഉണക്കുക ഈർപ്പം വെള്ളം",
+    "coffee-wildlife-wayanad-farms": "വയനാട് ആന വന്യജീവികൾ വന്യജീവി",
+    "coffee-shade-trees-kerala": "തണൽ മരങ്ങൾ മരം കുരുമുളക്",
+    "eudr-kerala-coffee-traceability": "കയറ്റുമതി യൂറോപ്പ് രേഖകൾ",
+    "kerala-coffee-farmer-producer-organisations": "കർഷകർ സംഘടന കർഷക ഉത്പാദക സംഘം",
+    "wayanad-carbon-neutral-coffee-park": "വയനാട് കൽപ്പറ്റ പാർക്ക് കാർബൺ",
+    "coffee-curing-works-wayanad": "വയനാട് ക്യൂറിംഗ് സംസ്കരണം",
+    "wayanad-coffee-soil-fertility": "വയനാട് മണ്ണ് മണ്ണിന്റെ മണ്ണുപരിശോധന മണ്ണ് പരിശോധന ഫലഭൂയിഷ്ഠത വളം",
+    "organic-coffee-certification-kerala": "ജൈവ ജൈവകൃഷി സർട്ടിഫിക്കേഷൻ",
+    "coffee-plant-nursery-kerala": "നഴ്സറി നഴ്‌സറി തൈകൾ നടീൽ",
+    "coffee-plant-pruning-kerala": "കൊമ്പ് കോതൽ കമ്പ് മുറിക്കൽ പ്രൂണിംഗ്",
+    "coffee-berry-borer-kerala": "കീടം തുരപ്പൻ കായ്തുരപ്പൻ",
+    "coffee-pulp-wastewater-kerala": "മാലിന്യം മലിനജലം കമ്പോസ്റ്റ് ജലം പൾപ്പ്",
+    "coffee-grower-schemes-kerala": "കർഷകർ പദ്ധതി പദ്ധതികൾ സബ്സിഡി കോഫി ബോർഡ്",
+    "coffee-leaf-rust-kerala": "ഇല തുരുമ്പ് ഇലത്തുരുമ്പ് രോഗം"
+};
+    const index = cards.map(c => clean(['കേരളം കേരള കാപ്പി കോഫി', keywords[one('h3 a',c).pathname.slice(1)] || '',c.dataset.search||'',one('h3',c).textContent,
       one('h3+p',c).textContent,one('img',c).alt].join(' ')));
     const state = history.state?.koGuideList || {};
     let limit = state.limit || 6;
