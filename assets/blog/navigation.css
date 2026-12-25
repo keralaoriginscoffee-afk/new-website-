@@ -1,0 +1,67 @@
+/* Shared Kerala Origins navigation. Keep the Blog link visible outside the menu. */
+.nav .wrap .ko-blog-link {
+  margin-left:auto;
+  margin-right:0;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  flex:0 0 auto;
+  min-height:44px;
+  min-width:44px;
+  color:var(--green,#0b4f3a);
+  text-underline-offset:5px;
+  text-decoration:underline;
+  text-decoration-thickness:1px;
+  font:700 15px/1.25 var(--body,Arial,sans-serif);
+}
+.nav .wrap .ko-blog-link:hover,.nav .wrap .ko-blog-link[aria-current="page"]{color:#ab341f}
+.nav .ko-blog-link+.menu-btn{margin-left:0}
+.nav .wrap{gap:clamp(14px,2vw,28px)}
+.nav a:focus-visible,.nav button:focus-visible,.menu a:focus-visible,.menu button:focus-visible{outline:3px solid #d78408;outline-offset:4px}
+.menu[role="dialog"]{overflow-y:auto;overscroll-behavior:contain}
+.menu[role="dialog"] .menu-top{flex-shrink:0}
+.menu[role="dialog"] .menu-links{flex-shrink:0}
+.ko-main-skip{position:fixed;left:14px;top:12px;z-index:99999;transform:translateY(-160%);background:#fff;color:#0b4f3a;padding:12px 18px;border:2px solid;font:700 16px/1.2 var(--body,Arial,sans-serif)}
+.ko-main-skip:focus{transform:none}
+.ko-journal .j-masthead h1{letter-spacing:-.032em}
+.ko-journal .j-masthead-intro{max-width:36ch}
+.ko-journal .j-feature h2{line-height:1.08;text-wrap:balance;letter-spacing:-.032em}
+.ko-journal .j-feature .j-description{max-width:40ch}
+.ko-journal .j-masthead-row{gap:24px}
+.ko-journal .j-feature .j-meta{row-gap:6px;flex-wrap:wrap}
+.ko-journal .j-new-guides .j-latest-line{row-gap:4px;flex-wrap:wrap}
+@media(max-width:820px){
+  .nav .wrap{gap:13px;padding-left:18px;padding-right:18px}
+  .nav .wrap>a:first-child{min-width:0;flex:0 1 auto}
+  .nav .wrap>a:first-child img{width:auto;max-width:100%;max-height:32px;object-fit:contain}
+  .nav .wrap .ko-blog-link{font-size:14px}
+  .nav .wrap .menu-btn{flex:0 0 auto;min-height:42px}
+  .menu[role="dialog"] .menu-links a{min-height:44px;font-size:clamp(26px, min(7.35vw, 5.3vh),40px);line-height:1.08}
+  .menu[role="dialog"] .menu-links .m{display:none}
+  .ko-journal .j-masthead-row{gap:12px}
+}
+@media(max-width:370px){
+  .nav .wrap{gap:8px;padding-left:12px;padding-right:12px}
+  .nav .wrap .menu-btn{font-size:12px;padding-inline:13px}
+  .menu[role="dialog"]{padding-inline:18px}
+  .menu[role="dialog"] .menu-links a{column-gap:10px}
+}
+@media(max-height:560px){.menu[role="dialog"] .menu-links a{font-size:26px;min-height:42px}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  .menu,.menu .m-fly,.menu .m-bob,.ko-blog-link{animation:none!important;transition:none!important}
+}
+
+.ko-journal .j-new-guides .j-feature h2{margin-top:0}
+.ko-journal .j-new-guides .j-feature .j-meta,.ko-journal .j-photo-credit,.ko-journal .j-latest-line p:last-child{font-size:13px}
+.ko-journal .j-button{font-size:15px}
+.ko-journal h1,.ko-journal h2{overflow-wrap:normal}
+@media(max-width:760px){
+ .ko-journal .j-masthead{padding-top:24px;padding-bottom:24px}
+ .ko-journal .j-masthead-row{gap:11px;margin-top:14px}
+ .ko-journal .j-masthead-intro{font-size:19px;line-height:1.43;padding-bottom:0}
+ .ko-journal .j-new-guides .j-feature{gap:19px;padding-top:19px}
+ .ko-journal .j-new-guides .j-feature h2{font-size:clamp(28px,8.4vw,40px);margin:0 0 14px}
+ .ko-journal .j-feature .j-description{font-size:19px;line-height:1.5}
+ .ko-journal .j-photo-credit{margin-top:7px;line-height:1.5}
+}
